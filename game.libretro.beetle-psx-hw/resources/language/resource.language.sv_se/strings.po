@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.beetle-psx\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2019-08-24 22:21i\n"
-"PO-Revision-Date: 2026-11-02 20:48+0000\n"
+"PO-Revision-Date: 2026-11-03 09:38+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-beetle-psx-hw/sv_se/>\n"
 "Language: sv_se\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.10.1\n"
+"X-Generator: Weblate 2026.11\n"
 
 msgctxt "Addon Summary"
 msgid "Sony - PlayStation (Beetle PSX HW)"
@@ -267,7 +267,7 @@ msgstr "Systemregion"
 
 msgctxt "#30077"
 msgid "System"
-msgstr ""
+msgstr "System"
 
 msgctxt "#30078"
 msgid "Change system and overclocking options."
@@ -283,283 +283,283 @@ msgstr "100% (Inbyggd)"
 
 msgctxt "#30081"
 msgid "50%"
-msgstr ""
+msgstr "50 %"
 
 msgctxt "#30082"
 msgid "60%"
-msgstr ""
+msgstr "60 %"
 
 msgctxt "#30083"
 msgid "70%"
-msgstr ""
+msgstr "70 %"
 
 msgctxt "#30084"
 msgid "80%"
-msgstr ""
+msgstr "80 %"
 
 msgctxt "#30085"
 msgid "90%"
-msgstr ""
+msgstr "90 %"
 
 msgctxt "#30086"
 msgid "110%"
-msgstr ""
+msgstr "110 %"
 
 msgctxt "#30087"
 msgid "120%"
-msgstr ""
+msgstr "120 %"
 
 msgctxt "#30088"
 msgid "130%"
-msgstr ""
+msgstr "130 %"
 
 msgctxt "#30089"
 msgid "140%"
-msgstr ""
+msgstr "140 %"
 
 msgctxt "#30090"
 msgid "150%"
-msgstr ""
+msgstr "150 %"
 
 msgctxt "#30091"
 msgid "160%"
-msgstr ""
+msgstr "160 %"
 
 msgctxt "#30092"
 msgid "170%"
-msgstr ""
+msgstr "170 %"
 
 msgctxt "#30093"
 msgid "180%"
-msgstr ""
+msgstr "180 %"
 
 msgctxt "#30094"
 msgid "190%"
-msgstr ""
+msgstr "190 %"
 
 msgctxt "#30095"
 msgid "200%"
-msgstr ""
+msgstr "200 %"
 
 msgctxt "#30096"
 msgid "210%"
-msgstr ""
+msgstr "210 %"
 
 msgctxt "#30097"
 msgid "220%"
-msgstr ""
+msgstr "220 %"
 
 msgctxt "#30098"
 msgid "230%"
-msgstr ""
+msgstr "230 %"
 
 msgctxt "#30099"
 msgid "240%"
-msgstr ""
+msgstr "240 %"
 
 msgctxt "#30100"
 msgid "250%"
-msgstr ""
+msgstr "250 %"
 
 msgctxt "#30101"
 msgid "260%"
-msgstr ""
+msgstr "260 %"
 
 msgctxt "#30102"
 msgid "270%"
-msgstr ""
+msgstr "270 %"
 
 msgctxt "#30103"
 msgid "280%"
-msgstr ""
+msgstr "280 %"
 
 msgctxt "#30104"
 msgid "290%"
-msgstr ""
+msgstr "290 %"
 
 msgctxt "#30105"
 msgid "300%"
-msgstr ""
+msgstr "300 %"
 
 msgctxt "#30106"
 msgid "310%"
-msgstr ""
+msgstr "310 %"
 
 msgctxt "#30107"
 msgid "320%"
-msgstr ""
+msgstr "320 %"
 
 msgctxt "#30108"
 msgid "330%"
-msgstr ""
+msgstr "330 %"
 
 msgctxt "#30109"
 msgid "340%"
-msgstr ""
+msgstr "340 %"
 
 msgctxt "#30110"
 msgid "350%"
-msgstr ""
+msgstr "350 %"
 
 msgctxt "#30111"
 msgid "360%"
-msgstr ""
+msgstr "360 %"
 
 msgctxt "#30112"
 msgid "370%"
-msgstr ""
+msgstr "370 %"
 
 msgctxt "#30113"
 msgid "380%"
-msgstr ""
+msgstr "380 %"
 
 msgctxt "#30114"
 msgid "390%"
-msgstr ""
+msgstr "390 %"
 
 msgctxt "#30115"
 msgid "400%"
-msgstr ""
+msgstr "400 %"
 
 msgctxt "#30116"
 msgid "410%"
-msgstr ""
+msgstr "410 %"
 
 msgctxt "#30117"
 msgid "420%"
-msgstr ""
+msgstr "420 %"
 
 msgctxt "#30118"
 msgid "430%"
-msgstr ""
+msgstr "430 %"
 
 msgctxt "#30119"
 msgid "440%"
-msgstr ""
+msgstr "440 %"
 
 msgctxt "#30120"
 msgid "450%"
-msgstr ""
+msgstr "450 %"
 
 msgctxt "#30121"
 msgid "460%"
-msgstr ""
+msgstr "460 %"
 
 msgctxt "#30122"
 msgid "470%"
-msgstr ""
+msgstr "470 %"
 
 msgctxt "#30123"
 msgid "480%"
-msgstr ""
+msgstr "480 %"
 
 msgctxt "#30124"
 msgid "490%"
-msgstr ""
+msgstr "490 %"
 
 msgctxt "#30125"
 msgid "500%"
-msgstr ""
+msgstr "500 %"
 
 msgctxt "#30126"
 msgid "510%"
-msgstr ""
+msgstr "510 %"
 
 msgctxt "#30127"
 msgid "520%"
-msgstr ""
+msgstr "520 %"
 
 msgctxt "#30128"
 msgid "530%"
-msgstr ""
+msgstr "530 %"
 
 msgctxt "#30129"
 msgid "540%"
-msgstr ""
+msgstr "540 %"
 
 msgctxt "#30130"
 msgid "550%"
-msgstr ""
+msgstr "550 %"
 
 msgctxt "#30131"
 msgid "560%"
-msgstr ""
+msgstr "560 %"
 
 msgctxt "#30132"
 msgid "570%"
-msgstr ""
+msgstr "570 %"
 
 msgctxt "#30133"
 msgid "580%"
-msgstr ""
+msgstr "580 %"
 
 msgctxt "#30134"
 msgid "590%"
-msgstr ""
+msgstr "590 %"
 
 msgctxt "#30135"
 msgid "600%"
-msgstr ""
+msgstr "600 %"
 
 msgctxt "#30136"
 msgid "610%"
-msgstr ""
+msgstr "610 %"
 
 msgctxt "#30137"
 msgid "620%"
-msgstr ""
+msgstr "620 %"
 
 msgctxt "#30138"
 msgid "630%"
-msgstr ""
+msgstr "630 %"
 
 msgctxt "#30139"
 msgid "640%"
-msgstr ""
+msgstr "640 %"
 
 msgctxt "#30140"
 msgid "650%"
-msgstr ""
+msgstr "650 %"
 
 msgctxt "#30141"
 msgid "660%"
-msgstr ""
+msgstr "660 %"
 
 msgctxt "#30142"
 msgid "670%"
-msgstr ""
+msgstr "670 %"
 
 msgctxt "#30143"
 msgid "680%"
-msgstr ""
+msgstr "680 %"
 
 msgctxt "#30144"
 msgid "690%"
-msgstr ""
+msgstr "690 %"
 
 msgctxt "#30145"
 msgid "700%"
-msgstr ""
+msgstr "700 %"
 
 msgctxt "#30146"
 msgid "710%"
-msgstr ""
+msgstr "710 %"
 
 msgctxt "#30147"
 msgid "720%"
-msgstr ""
+msgstr "720 %"
 
 msgctxt "#30148"
 msgid "730%"
-msgstr ""
+msgstr "730 %"
 
 msgctxt "#30149"
 msgid "740%"
-msgstr ""
+msgstr "740 %"
 
 msgctxt "#30150"
 msgid "750%"
-msgstr ""
+msgstr "750 %"
 
 msgctxt "#30151"
 msgid "Enable overclocking of the 2D rasterizer contained within the emulated PSX's GPU. Does not improve 3D rendering, and in general has little effect."
@@ -571,11 +571,11 @@ msgstr "1x (Nativ)"
 
 msgctxt "#30153"
 msgid "2x"
-msgstr ""
+msgstr "2x"
 
 msgctxt "#30154"
 msgid "4x"
-msgstr ""
+msgstr "4x"
 
 msgctxt "#30155"
 msgid "8x"
@@ -583,11 +583,11 @@ msgstr "8x"
 
 msgctxt "#30156"
 msgid "16x"
-msgstr ""
+msgstr "16x"
 
 msgctxt "#30157"
 msgid "32x"
-msgstr ""
+msgstr "32x"
 
 msgctxt "#30158"
 msgid "Lower all emulated GTE (CPU coprocessor for 3D graphics) operations to a constant one-cycle latency. For games that make heavy use of the GTE, this can greatly improve frame rate and frame time stability."
@@ -619,19 +619,19 @@ msgstr "2x (Standard)"
 
 msgctxt "#30165"
 msgid "6x"
-msgstr ""
+msgstr "6x"
 
 msgctxt "#30166"
 msgid "10x"
-msgstr ""
+msgstr "10x"
 
 msgctxt "#30167"
 msgid "12x"
-msgstr ""
+msgstr "12x"
 
 msgctxt "#30168"
 msgid "14x"
-msgstr ""
+msgstr "14x"
 
 msgctxt "#30169"
 msgid "Skip the PlayStation BIOS boot animation normally displayed when loading content. Note: Enabling this causes compatibility issues with a number of games (PAL copy protected games, Saga Frontier, etc.)."
@@ -643,39 +643,39 @@ msgstr "Åsidosätt det vanliga regionsspecifika BIOS med ett regionsfritt BIOS 
 
 msgctxt "#30171"
 msgid "PSP PS1 BIOS"
-msgstr ""
+msgstr "PSP PS1 BIOS"
 
 msgctxt "#30172"
 msgid "PS3 PS1 BIOS"
-msgstr ""
+msgstr "PS3 PS1 BIOS"
 
 msgctxt "#30173"
 msgid "OpenBIOS"
-msgstr ""
+msgstr "OpenBIOS"
 
 msgctxt "#30174"
 msgid "Sets the fallback region used when content cannot be auto-detected (e.g. raw PS-X EXE files). Disc-based games still use the region embedded on the disc. Restart required."
-msgstr ""
+msgstr "Anger reservregionen som används när innehåll inte kan identifieras automatiskt (t.ex. råa PS-X EXE-filer). Skivbaserade spel använder fortfarande regionen som är inbäddad på skivan. Omstart krävs."
 
 msgctxt "#30175"
 msgid "Auto"
-msgstr ""
+msgstr "Automatiskt"
 
 msgctxt "#30176"
 msgid "NTSC-J (Japan)"
-msgstr ""
+msgstr "NTSC-J (Japan)"
 
 msgctxt "#30177"
 msgid "NTSC-U (North America)"
-msgstr ""
+msgstr "NTSC-U (Nordamerika)"
 
 msgctxt "#30178"
 msgid "PAL (Europe)"
-msgstr ""
+msgstr "PAL (Europa)"
 
 msgctxt "#30179"
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 msgctxt "#30180"
 msgid "Change aspect ratio, display cropping, video filter and frame skipping settings."
@@ -707,67 +707,67 @@ msgstr "Möjliggör korrekt emulering av framebuffereffekter (t.ex. rörelseosk�
 
 msgctxt "#30187"
 msgid "Color Format"
-msgstr ""
+msgstr "Färgformat"
 
 msgctxt "#30188"
 msgid "Selects the output color depth. '24-bit (Standard)' is the historical 8-bit-per-channel output. '30-bit Color (HDR)' outputs 10-bit-per-channel, PQ-encoded Rec.2020 (HDR10) for display on an HDR-capable screen: the renderer already carries more than 8 bits of internal precision, so this both reduces banding on upscaled gradients and lets emissive content sit above SDR white. Takes effect with the Vulkan and OpenGL hardware renderers and requires frontend HDR support; it falls back to 24-bit on the Software renderer or when the frontend cannot present HDR10. Restart required."
-msgstr ""
+msgstr "Väljer färgdjupet för utdata. ”24-bitars (standard)” är den historiska utdata med 8 bitar per kanal. ”30-bitars färg (HDR)” ger utdata med 10 bitar per kanal, PQ-kodad Rec.2020 (HDR10), för visning på en HDR-kapabel skärm: renderaren använder redan mer än 8 bitars intern precision, så detta både minskar bandning i uppskalade toningar och låter emissivt innehåll ligga över SDR-vitt. Träder i kraft med Vulkan- och OpenGL-maskinvarurenderarna och kräver HDR-stöd i gränssnittet; den återgår till 24 bitar med programvarurenderaren eller när gränssnittet inte kan visa HDR10. Omstart krävs."
 
 msgctxt "#30189"
 msgid "24-bit (Standard)"
-msgstr ""
+msgstr "24-bitars (standard)"
 
 msgctxt "#30190"
 msgid "30-bit Color (HDR)"
-msgstr ""
+msgstr "30-bitars färg (HDR)"
 
 msgctxt "#30191"
 msgid "HDR Highlight Roll-Off"
-msgstr ""
+msgstr "Avtoning av HDR-högdagrar"
 
 msgctxt "#30192"
 msgid "Selects how additive highlights that rise above SDR white are compressed toward the HDR peak, when 'Color Format' is set to '30-bit Color (HDR)'. 'Reinhard (Soft Knee)' is a gentle, gradual roll-off. 'ACES (Filmic)' uses a shoulder that rises faster and reaches the peak sooner, giving punchier highlights. Only affects over-white emissive/additive content on the hardware-renderer HDR path; ordinary colour and everything in the standard range are identical either way. Has no effect on the Software renderer or in 24-bit mode."
-msgstr ""
+msgstr "Väljer hur additiva högdagrar som ligger över SDR-vitt komprimeras mot HDR-toppen när ”Färgformat” är satt till ”30-bitars färg (HDR)”. ”Reinhard (mjuk avtoning)” är en mjuk, gradvis avtoning. ”ACES (filmiskt)” använder en kurva som stiger snabbare och når toppen tidigare, vilket ger mer kraftfulla högdagrar. Påverkar bara emissivt/additivt innehåll över vitt i HDR-sökvägen för maskinvarurendering; vanliga färger och allt inom standardomfånget är identiskt i båda fallen. Har ingen effekt med programvarurenderaren eller i 24-bitarsläget."
 
 msgctxt "#30193"
 msgid "Reinhard (Soft Knee)"
-msgstr ""
+msgstr "Reinhard (mjuk avtoning)"
 
 msgctxt "#30194"
 msgid "ACES (Filmic)"
-msgstr ""
+msgstr "ACES (filmiskt)"
 
 msgctxt "#30195"
 msgid "Source Colour Primaries"
-msgstr ""
+msgstr "Primärfärger för källa"
 
 msgctxt "#30196"
 msgid "Selects the chromaticities the game's colours are interpreted against. PSX content was not authored on a modern Rec.709 display, and which real colours a given RGB value stands for depends on the monitor it was made on. This is independent of 'Analog Video Cable' - primaries belong to the authoring display, not the wire - so it applies to RGB output as well. 'Rec.709' (default) leaves the picture matching the 24-bit path. 'SMPTE-C' is the NTSC-era studio standard and shifts colour by around 6%. 'EBU' is the PAL equivalent and differs from Rec.709 in green alone, by about 4%. 'NTSC 1953' is the original FCC standard, dramatically wider - its green sits 40% outside Rec.709 and is only representable at all on a wide-gamut HDR display. 'Auto' picks SMPTE-C or EBU from the disc region. Works in 24-bit mode too, though every option maps some colours outside Rec.709 and a standard display clips those - 'NTSC 1953' in particular only shows properly on a wide-gamut HDR screen."
-msgstr ""
+msgstr "Väljer vilka primärfärger spelets färger tolkas mot. PSX-innehåll skapades inte på en modern Rec.709-skärm, och vilka verkliga färger ett givet RGB-värde står för beror på skärmen som det skapades på. Detta är oberoende av ”Analog videokabel” – primärfärgerna hör till skärmen som användes vid framtagningen, inte kabeln – och gäller därför även RGB-utdata. ”Rec.709” (standard) låter bilden motsvara 24-bitarsläget. ”SMPTE-C” är studiostandarden från NTSC-eran och förskjuter färgen med omkring 6 %. ”EBU” är PAL-motsvarigheten och skiljer sig från Rec.709 endast i grönt, med omkring 4 %. ”NTSC 1953” är FCC:s ursprungliga standard och är betydligt bredare – dess gröna ligger 40 % utanför Rec.709 och kan bara återges alls på en HDR-skärm med stort färgomfång. ”Auto” väljer SMPTE-C eller EBU utifrån skivregionen. Fungerar även i 24-bitarsläge, även om varje alternativ mappar vissa färger utanför Rec.709 och en standardskärm beskär dem – särskilt ”NTSC 1953” visas endast korrekt på en HDR-skärm med stort färgomfång."
 
 msgctxt "#30197"
 msgid "Rec.709 (Match 24-bit)"
-msgstr ""
+msgstr "Rec.709 (matchar 24 bitar)"
 
 msgctxt "#30198"
 msgid "Auto (By Region)"
-msgstr ""
+msgstr "Automatiskt (efter region)"
 
 msgctxt "#30199"
 msgid "SMPTE-C (NTSC Studio)"
-msgstr ""
+msgstr "SMPTE-C (NTSC-studio)"
 
 msgctxt "#30200"
 msgid "EBU (PAL)"
-msgstr ""
+msgstr "EBU (PAL)"
 
 msgctxt "#30201"
 msgid "NTSC 1953 (Wide)"
-msgstr ""
+msgstr "NTSC 1953 (brett)"
 
 msgctxt "#30202"
 msgid "NTSC Black Setup"
-msgstr ""
+msgstr "NTSC-svartnivå"
 
 msgctxt "#30203"
 msgid "Simulates a mismatch in where black sits in the signal. NTSC-M, as used in North America, places black 7.5 IRE above blanking; NTSC-J in Japan and PAL everywhere else place it at 0. A console and television from the same market cancel out and look correct, so this does nothing by default - it only matters when a disc crossed between them, which is the better documented difference between NTSC-J and NTSC-M hardware. 'Lifted' reads a North American signal without the compensation, raising black to about 7.5% so the picture looks washed out. 'Crushed' reads a Japanese signal as though it carried the pedestal, clipping everything below 7.5% to black and raising contrast. Only affects 'Analog Video Cable' modes other than RGB, which carries no pedestal, and has no effect on PAL discs."
@@ -775,19 +775,19 @@ msgstr ""
 
 msgctxt "#30204"
 msgid "Matched (No Shift)"
-msgstr ""
+msgstr "Matchad (ingen förskjutning)"
 
 msgctxt "#30205"
 msgid "Lifted (NTSC-M Signal, 0 IRE Display)"
-msgstr ""
+msgstr "Förhöjd (NTSC-M-signal, 0 IRE-skärm)"
 
 msgctxt "#30206"
 msgid "Crushed (NTSC-J Signal, 7.5 IRE Display)"
-msgstr ""
+msgstr "Klippt (NTSC-J-signal, 7,5 IRE-skärm)"
 
 msgctxt "#30207"
 msgid "Analog Carrier Phase Error"
-msgstr ""
+msgstr "Analogt fasfel för bärvåg"
 
 msgctxt "#30208"
 msgid "Misaligns the decoder's colour carrier by the given number of degrees, as a mistuned or drifting television would be. Zero on a direct cable; a real effect over RF, where the modulator and channel introduce it. The two systems fail very differently, which is the point: on NTSC the whole picture shifts hue and stays shifted, while on PAL the error lands opposite on alternate lines and the decoder's delay line averages most of it back out, trading a little saturation for it. Only affects 'Analog Video Cable' modes other than RGB."
@@ -795,27 +795,27 @@ msgstr ""
 
 msgctxt "#30209"
 msgid "Off"
-msgstr ""
+msgstr "Av"
 
 msgctxt "#30210"
 msgid "5 degrees"
-msgstr ""
+msgstr "5 grader"
 
 msgctxt "#30211"
 msgid "10 degrees"
-msgstr ""
+msgstr "10 grader"
 
 msgctxt "#30212"
 msgid "25 degrees"
-msgstr ""
+msgstr "25 grader"
 
 msgctxt "#30213"
 msgid "45 degrees"
-msgstr ""
+msgstr "45 grader"
 
 msgctxt "#30214"
 msgid "Analog Video Cable"
-msgstr ""
+msgstr "Analog videokabel"
 
 msgctxt "#30215"
 msgid "Simulates the cable between the console and the television, including the colour encoding and the television's decoder. 'No Simulation' switches the chain off entirely and hands the framebuffer straight to the display (default). 'RGB (SCART)' is the sharpest output the PSX could produce: the multi-out carries analog RGB, so nothing is modulated and none of the encoding artifacts below can occur - but it is still an analog wire, so it is band-limited by the console's video amplifier and the set's input stage rather than being infinitely sharp. 'S-Video' band-limits colour heavily but keeps luma and colour on separate wires, so fine detail stays clean. 'Composite' sums them onto one wire, which the decoder then has to pull apart again, costing luma detail and adding colour smearing and rainbow fringing on fine patterns. 'RF' models an external modulator - the console itself has none, only a DC jack to power one - narrowing luma further and adding the beat pattern the sound carrier makes against the colour subcarrier, which is strongest on saturated colour. Works at any internal resolution: the extra samples are resolved down before the signal is generated, so higher settings act as supersampling into the cable rather than a wider signal, and the output still carries the sub-pixel detail the decoder produces. Supported by the Vulkan and OpenGL renderers, and ignored by the Software renderer. On OpenGL the filter that removes 'hanging dots' - the fine dotted pattern along horizontal colour edges - needs GL 4.3 or GLES 3.1; on an older driver the simulation still runs, but 'Composite' and 'RF' will show those dots. Applies immediately; no restart needed."
