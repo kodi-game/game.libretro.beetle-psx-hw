@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.beetle-psx\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2019-08-24 22:21i\n"
-"PO-Revision-Date: 2026-11-03 09:38+0000\n"
+"PO-Revision-Date: 2026-11-03 10:06+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-beetle-psx-hw/sv_se/>\n"
 "Language: sv_se\n"
@@ -771,7 +771,7 @@ msgstr "NTSC-svartnivå"
 
 msgctxt "#30203"
 msgid "Simulates a mismatch in where black sits in the signal. NTSC-M, as used in North America, places black 7.5 IRE above blanking; NTSC-J in Japan and PAL everywhere else place it at 0. A console and television from the same market cancel out and look correct, so this does nothing by default - it only matters when a disc crossed between them, which is the better documented difference between NTSC-J and NTSC-M hardware. 'Lifted' reads a North American signal without the compensation, raising black to about 7.5% so the picture looks washed out. 'Crushed' reads a Japanese signal as though it carried the pedestal, clipping everything below 7.5% to black and raising contrast. Only affects 'Analog Video Cable' modes other than RGB, which carries no pedestal, and has no effect on PAL discs."
-msgstr ""
+msgstr "Simulerar en avvikelse i svartnivåns placering i signalen. NTSC-M, som används i Nordamerika, placerar svart 7,5 IRE över släckningsnivån; NTSC-J i Japan och PAL överallt annars placerar det på 0. En konsol och TV från samma marknad kompenserar för varandra och ser korrekta ut, så inställningen gör inget som standard. Den spelar bara roll när en skiva har flyttats mellan marknaderna, vilket är den bäst dokumenterade skillnaden mellan NTSC-J- och NTSC-M-hårdvara. ”Förhöjd” läser en nordamerikansk signal utan kompensation och höjer svart till ungefär 7,5 %, så att bilden ser urvattnad ut. ”Klippt” läser en japansk signal som om den hade svartnivåoffset, klipper allt under 7,5 % till svart och ökar kontrasten. Påverkar bara andra lägen för ”Analog videokabel” än RGB, som saknar svartnivåoffset, och har ingen effekt på PAL-skivor."
 
 msgctxt "#30204"
 msgid "Matched (No Shift)"
@@ -791,7 +791,7 @@ msgstr "Analogt fasfel för bärvåg"
 
 msgctxt "#30208"
 msgid "Misaligns the decoder's colour carrier by the given number of degrees, as a mistuned or drifting television would be. Zero on a direct cable; a real effect over RF, where the modulator and channel introduce it. The two systems fail very differently, which is the point: on NTSC the whole picture shifts hue and stays shifted, while on PAL the error lands opposite on alternate lines and the decoder's delay line averages most of it back out, trading a little saturation for it. Only affects 'Analog Video Cable' modes other than RGB."
-msgstr ""
+msgstr "Förskjuter dekoderns färgbärare med angivet antal grader, som på en felinställd eller drivande TV. Värdet är noll med direkt kabel, men effekten är verklig över RF, där modulatorn och kanalen orsakar den. Systemen beter sig mycket olika: med NTSC förskjuts hela bildens färgton och förblir förskjuten, medan felet med PAL hamnar motsatt på varannan rad och dekoderns fördröjningslinje medelvärdesbildar bort större delen av det, mot en liten förlust av färgmättnad. Påverkar bara andra lägen för ”Analog videokabel” än RGB."
 
 msgctxt "#30209"
 msgid "Off"
@@ -819,71 +819,71 @@ msgstr "Analog videokabel"
 
 msgctxt "#30215"
 msgid "Simulates the cable between the console and the television, including the colour encoding and the television's decoder. 'No Simulation' switches the chain off entirely and hands the framebuffer straight to the display (default). 'RGB (SCART)' is the sharpest output the PSX could produce: the multi-out carries analog RGB, so nothing is modulated and none of the encoding artifacts below can occur - but it is still an analog wire, so it is band-limited by the console's video amplifier and the set's input stage rather than being infinitely sharp. 'S-Video' band-limits colour heavily but keeps luma and colour on separate wires, so fine detail stays clean. 'Composite' sums them onto one wire, which the decoder then has to pull apart again, costing luma detail and adding colour smearing and rainbow fringing on fine patterns. 'RF' models an external modulator - the console itself has none, only a DC jack to power one - narrowing luma further and adding the beat pattern the sound carrier makes against the colour subcarrier, which is strongest on saturated colour. Works at any internal resolution: the extra samples are resolved down before the signal is generated, so higher settings act as supersampling into the cable rather than a wider signal, and the output still carries the sub-pixel detail the decoder produces. Supported by the Vulkan and OpenGL renderers, and ignored by the Software renderer. On OpenGL the filter that removes 'hanging dots' - the fine dotted pattern along horizontal colour edges - needs GL 4.3 or GLES 3.1; on an older driver the simulation still runs, but 'Composite' and 'RF' will show those dots. Applies immediately; no restart needed."
-msgstr ""
+msgstr "Simulerar kabeln mellan konsolen och TV:n, inklusive färgkodningen och TV:ns dekoder. ”Ingen simulering” stänger av kedjan helt och skickar bildbufferten direkt till bildskärmen (standard). ”RGB (SCART)” är den skarpaste utdata som PSX kan producera: multi-out-uttaget bär analog RGB, så inget moduleras och inga av kodningsartefakterna nedan kan uppstå. Det är dock fortfarande en analog ledning, så den begränsas i bandbredd av konsolens videoförstärkare och TV:ns ingångssteg i stället för att vara oändligt skarp. ”S-video” bandbegränsar färgen kraftigt men håller luminans och färg på separata ledningar, så fina detaljer förblir rena. ”Komposit” summerar dem på en ledning, som dekodern sedan måste separera igen, vilket kostar luminansdetaljer och lägger till färgutsmetning och regnbågsfransar i fina mönster. ”RF” modellerar en extern modulator – konsolen har ingen själv utan bara ett DC-uttag för att strömförsörja en – vilket begränsar luminansen ytterligare och lägger till det svävningsmönster som ljudbäraren skapar mot färgbäraren, starkast vid mättade färger. Fungerar vid alla interna upplösningar: de extra samplen skalas ned före signalgenereringen, så högre inställningar fungerar som supersampling till kabeln snarare än en bredare signal, och utdata behåller ändå den underbildpunktsdetalj som dekodern producerar. Stöds av Vulkan- och OpenGL-renderarna och ignoreras av programvarurenderaren. I OpenGL kräver filtret som tar bort ”hängande punkter” – det fina prickmönstret längs vågräta färgkanter – GL 4.3 eller GLES 3.1. På en äldre drivrutin körs simuleringen fortfarande, men ”Komposit” och ”RF” visar punkterna. Tillämpas direkt; ingen omstart krävs."
 
 msgctxt "#30216"
 msgid "No Simulation"
-msgstr ""
+msgstr "Ingen simulering"
 
 msgctxt "#30217"
 msgid "RGB (SCART)"
-msgstr ""
+msgstr "RGB (SCART)"
 
 msgctxt "#30218"
 msgid "S-Video"
-msgstr ""
+msgstr "S-video"
 
 msgctxt "#30219"
 msgid "Composite"
-msgstr ""
+msgstr "Komposit"
 
 msgctxt "#30220"
 msgid "RF"
-msgstr ""
+msgstr "RF"
 
 msgctxt "#30221"
 msgid "Reference Display Gamma"
-msgstr ""
+msgstr "Referensgamma för bildskärm"
 
 msgctxt "#30222"
 msgid "Selects the display gamma the console's output is assumed to be viewed through. Used in two places: to linearise the picture before re-encoding it for HDR, and to decide what 'average' means when supersampled or multisampled samples are combined - those estimate how much light a pixel emits, so they are averaged as light rather than as stored values. This decides whether HDR lands at the same brightness the standard path did on your screen - it does not change accuracy, only the match between the two. 'BT.1886 (Gamma 2.4)' is the default and matches the frontend's own SDR-to-HDR conversion and a TV-like reference. 'Gamma 2.2' suits a PC monitor tracking sRGB's nominal gamma. 'sRGB (Piecewise)' matches how Windows composites standard content onto an HDR desktop and lifts shadow detail. If HDR looks dimmer or more contrasty than 24-bit on the same display, try 'Gamma 2.2' or 'sRGB (Piecewise)'. Has no effect on the Software renderer."
-msgstr ""
+msgstr "Väljer det bildskärmsgamma som konsolens utdata antas visas med. Det används på två ställen: för att linjärisera bilden före omkodning till HDR och för att avgöra vad ”genomsnitt” betyder när supersamplade eller multisamplade sampel kombineras. De uppskattar hur mycket ljus en bildpunkt avger och medelvärdesbildas därför som ljus, inte som lagrade värden. Detta avgör om HDR får samma ljusstyrka på skärmen som standardvägen; noggrannheten ändras inte, bara överensstämmelsen mellan dem. ”BT.1886 (Gamma 2.4)” är standard och motsvarar gränssnittets egen SDR-till-HDR-konvertering samt en TV-liknande referens. ”Gamma 2.2” passar en PC-bildskärm som följer sRGB:s nominella gamma. ”sRGB (styckevis)” motsvarar hur Windows sammanfogar standardinnehåll på ett HDR-skrivbord och lyfter skuggdetaljer. Om HDR ser mörkare eller mer kontrastrikt ut än 24-bitarsläget på samma bildskärm kan du prova ”Gamma 2.2” eller ”sRGB (styckevis)”. Påverkar inte programvarurenderaren."
 
 msgctxt "#30223"
 msgid "BT.1886 (Gamma 2.4)"
-msgstr ""
+msgstr "BT.1886 (Gamma 2.4)"
 
 msgctxt "#30224"
 msgid "Gamma 2.2"
-msgstr ""
+msgstr "Gamma 2.2"
 
 msgctxt "#30225"
 msgid "sRGB (Piecewise)"
-msgstr ""
+msgstr "sRGB (styckevis)"
 
 msgctxt "#30226"
 msgid "HDR Additive Overbright"
-msgstr ""
+msgstr "HDR-additiv överljusstyrka"
 
 msgctxt "#30227"
 msgid "Controls whether additive and subtractive blend sources may exceed reference white on the hardware-renderer HDR path, when 'Color Format' is set to '30-bit Color (HDR)'. On the OpenGL renderer this affects additive sources only. 'Off' clamps each source to reference white before blending (matching real hardware), so highlights only rise above white where translucent layers stack - accurate and controlled. 'On' lets bright modulated sources push additive/subtractive effects roughly twice as hard for punchier single-layer glow (lasers, lightning, flames), at the cost of accuracy. Opaque surfaces are clamped either way. No effect on the Software renderer or in 24-bit mode."
-msgstr ""
+msgstr "Styr om additiva och subtraktiva blandningskällor får överskrida referensvitt i HDR-vägen för hårdvarurenderaren när ”Färgformat” är satt till ”30-bitars färg (HDR)”. I OpenGL-renderaren påverkar detta bara additiva källor. ”Av” begränsar varje källa till referensvitt före blandning (som riktig hårdvara), så högdagrar stiger bara över vitt där genomskinliga lager staplas – korrekt och kontrollerat. ”På” låter ljusa modulerade källor driva additiva/subtraktiva effekter ungefär dubbelt så hårt för kraftigare glöd i ett enskilt lager (lasrar, blixtar, lågor), på bekostnad av noggrannheten. Ogenomskinliga ytor begränsas oavsett. Påverkar inte programvarurenderaren eller 24-bitarsläget."
 
 msgctxt "#30228"
 msgid "Off (Reference White Sources)"
-msgstr ""
+msgstr "Av (källor med referensvitt)"
 
 msgctxt "#30229"
 msgid "On (Boosted Sources)"
-msgstr ""
+msgstr "På (förstärkta källor)"
 
 msgctxt "#30230"
 msgid "HDR True Multi-Pass Blending"
-msgstr ""
+msgstr "HDR – äkta blandning i flera pass"
 
 msgctxt "#30231"
 msgid "Selects how subtractive semi-transparency is blended on the Vulkan HDR path, when 'Color Format' is set to '30-bit Color (HDR)'. Both settings floor the result at zero exactly as real hardware does. 'Off' uses fixed-function blending followed by a single cheap floor pass per batch - hardware-accurate at almost no cost. 'On' instead routes every subtractive primitive through the same per-primitive programmable blend path used for mask-tested draws; this additionally lets 'HDR Additive Overbright' boost subtractive sources (deeper single-layer cuts), at a per-primitive synchronisation cost that can add up in subtractive-heavy scenes such as drop shadows and screen fades. No effect on the OpenGL/Software renderers or in 24-bit mode."
-msgstr ""
+msgstr "Väljer hur subtraktiv halvgenomskinlighet blandas i Vulkan HDR-vägen när ”Färgformat” är satt till ”30-bitars färg (HDR)”. Båda inställningarna begränsar resultatet till minst noll precis som riktig hårdvara. ”Av” använder blandning med fast funktion följt av en enda billig begränsningspassering per batch – hårdvarukorrekt till nästan ingen kostnad. ”På” dirigerar i stället varje subtraktiv primitiv genom samma programmerbara blandningsväg per primitiv som används för masktestade ritningar. Det låter dessutom ”HDR-additiv överljusstyrka” förstärka subtraktiva källor (djupare snitt i ett lager), men med en synkroniseringskostnad per primitiv som kan bli stor i scener med mycket subtraktion, som slagskuggor och skärmtoningar. Påverkar inte OpenGL-/programvarurenderarna eller 24-bitarsläget."
 
 msgctxt "#30232"
 msgid "Higher color depth can reduce color banding effects without the use of dithering. 16 bpp emulates original hardware but may have visible banding if dithering is not enabled. 'Dithering Pattern' is recommended to be disabled when this option is set to 32 bpp."
@@ -895,7 +895,7 @@ msgstr "16 bpp (Nativ)"
 
 msgctxt "#30234"
 msgid "32 bpp"
-msgstr ""
+msgstr "32 bpp"
 
 msgctxt "#30235"
 msgid "'1x (Native)' emulates native low resolution dithering used by original hardware to smooth out color banding artifacts visible at native color depth. 'Internal Resolution' scales dithering granularity to the configured internal resolution for cleaner results. Recommended to be disabled when running at 32 bpp color depth. Note: On Vulkan, enabling this will force downsampling to native color depth, while disabling will automatically enable output at higher color depth."
@@ -923,15 +923,15 @@ msgstr "3-Punkt"
 
 msgctxt "#30241"
 msgid "SABR"
-msgstr ""
+msgstr "SABR"
 
 msgctxt "#30242"
 msgid "xBR"
-msgstr ""
+msgstr "xBR"
 
 msgctxt "#30243"
 msgid "JINC2"
-msgstr ""
+msgstr "JINC2"
 
 msgctxt "#30244"
 msgid "Automatic Toggling allows the core to switch between progressive and interlaced rates."
@@ -951,23 +951,23 @@ msgstr "Tvinga frekvens med interlace"
 
 msgctxt "#30248"
 msgid "'Weave' shows both fields on the same frame for full high resolution still image, 'Bob' sacrificies resolution clarity for motion clarity. 'Bob (Offset)' is Bob with the current field doubled into the full surface height with a one-line offset between fields, preserving the libretro output resolution while keeping Bob-style smooth motion. 'FastMAD (Motion Adaptive)' weaves still pixels and vertically-interpolates moving pixels per-pixel, full output height with neither weave's comb on motion nor bob's halved resolution. 'Off' makes the software renderer match the hardware (Vulkan/OpenGL) renderer behaviour by rasterising to all VRAM lines every frame and deferring scanout to the end of the frame, eliminating comb-on-motion in interlaced games. Note: programs that DMA to VRAM during scanout (some demos using >512-line PAL framebuffer-wrap tricks), or that update moving sprites via CPU-to-VRAM image transfers tied to the displayed field (e.g. Pro Pinball), may show stale rows or sprite ghosting under 'Off'; use 'Weave', 'Bob', 'Bob (Offset)', or 'FastMAD' for those."
-msgstr ""
+msgstr "”Vävning” visar båda fälten i samma bildruta för en stillbild med full hög upplösning, medan ”Bob” offrar upplösningsskärpa för rörelseskärpa. ”Bob (förskjutning)” är Bob där det aktuella fältet fördubblas till hela ytans höjd med en rads förskjutning mellan fälten. Det bevarar libretro-utdataupplösningen samtidigt som Bobs jämna rörelse behålls. ”FastMAD (rörelseadaptiv)” väver stillastående bildpunkter och vertikalinterpolerar rörliga bildpunkter per bildpunkt, med full utdatahöjd utan vare sig vävningens kamartefakter i rörelse eller Bobs halverade upplösning. ”Av” gör att programvarurenderaren matchar hårdvarurenderarnas (Vulkan/OpenGL) beteende genom att rastrera alla VRAM-rader i varje bildruta och skjuta upp skärmavsökningen till bildrutans slut, vilket eliminerar kamartefakter i rörelse i sammanflätade spel. Obs! Program som DMA:ar till VRAM under skärmavsökningen (vissa demon som använder PAL-bildbuffertomslag med fler än 512 rader), eller som uppdaterar rörliga spritefigurer via CPU-till-VRAM-bildöverföringar bundna till det visade fältet (till exempel Pro Pinball), kan visa inaktuella rader eller spökbilder av spritefigurer med ”Av”. Använd då ”Vävning”, ”Bob”, ”Bob (förskjutning)” eller ”FastMAD”."
 
 msgctxt "#30249"
 msgid "Weave"
-msgstr ""
+msgstr "Vävning"
 
 msgctxt "#30250"
 msgid "Bob"
-msgstr ""
+msgstr "Bob"
 
 msgctxt "#30251"
 msgid "Bob (Offset)"
-msgstr ""
+msgstr "Bob (förskjutning)"
 
 msgctxt "#30252"
 msgid "FastMAD (Motion Adaptive)"
-msgstr ""
+msgstr "FastMAD (rörelseadaptiv)"
 
 msgctxt "#30253"
 msgid "Repeat the previous frame if the core has nothing new to display."
@@ -999,7 +999,7 @@ msgstr "Tvinga NTSC"
 
 msgctxt "#30260"
 msgid "Force 16:9"
-msgstr ""
+msgstr "Framtvinga 16:9"
 
 msgctxt "#30261"
 msgid "Full native image or no borders."
@@ -1007,7 +1007,7 @@ msgstr "Fullständig inbyggd bild eller inga ramar."
 
 msgctxt "#30262"
 msgid "Disabled"
-msgstr ""
+msgstr "Inaktiverad"
 
 msgctxt "#30263"
 msgid "Horizontal"
@@ -1023,87 +1023,87 @@ msgstr "Minska bredden på den beskärda bilden med det angivna antalet bildpunk
 
 msgctxt "#30266"
 msgid "0"
-msgstr ""
+msgstr "0"
 
 msgctxt "#30267"
 msgid "1px"
-msgstr ""
+msgstr "1 px"
 
 msgctxt "#30268"
 msgid "2px"
-msgstr ""
+msgstr "2 px"
 
 msgctxt "#30269"
 msgid "3px"
-msgstr ""
+msgstr "3 px"
 
 msgctxt "#30270"
 msgid "4px"
-msgstr ""
+msgstr "4 px"
 
 msgctxt "#30271"
 msgid "5px"
-msgstr ""
+msgstr "5 px"
 
 msgctxt "#30272"
 msgid "6px"
-msgstr ""
+msgstr "6 px"
 
 msgctxt "#30273"
 msgid "7px"
-msgstr ""
+msgstr "7 px"
 
 msgctxt "#30274"
 msgid "8px"
-msgstr ""
+msgstr "8 px"
 
 msgctxt "#30275"
 msgid "9px"
-msgstr ""
+msgstr "9 px"
 
 msgctxt "#30276"
 msgid "10px"
-msgstr ""
+msgstr "10 px"
 
 msgctxt "#30277"
 msgid "11px"
-msgstr ""
+msgstr "11 px"
 
 msgctxt "#30278"
 msgid "12px"
-msgstr ""
+msgstr "12 px"
 
 msgctxt "#30279"
 msgid "13px"
-msgstr ""
+msgstr "13 px"
 
 msgctxt "#30280"
 msgid "14px"
-msgstr ""
+msgstr "14 px"
 
 msgctxt "#30281"
 msgid "15px"
-msgstr ""
+msgstr "15 px"
 
 msgctxt "#30282"
 msgid "16px"
-msgstr ""
+msgstr "16 px"
 
 msgctxt "#30283"
 msgid "17px"
-msgstr ""
+msgstr "17 px"
 
 msgctxt "#30284"
 msgid "18px"
-msgstr ""
+msgstr "18 px"
 
 msgctxt "#30285"
 msgid "19px"
-msgstr ""
+msgstr "19 px"
 
 msgctxt "#30286"
 msgid "20px"
-msgstr ""
+msgstr "20 px"
 
 msgctxt "#30287"
 msgid "Offset horizontally to the right (positive) or left (negative) by the specified number of pixels. May be used to correct alignment issues. Only supported by the software renderer."
@@ -1111,99 +1111,99 @@ msgstr "Förskjut horisontellt åt höger (positivt) eller vänster (negativt) m
 
 msgctxt "#30288"
 msgid "-12px"
-msgstr ""
+msgstr "-12 px"
 
 msgctxt "#30289"
 msgid "-11px"
-msgstr ""
+msgstr "-11 px"
 
 msgctxt "#30290"
 msgid "-10px"
-msgstr ""
+msgstr "-10 px"
 
 msgctxt "#30291"
 msgid "-9px"
-msgstr ""
+msgstr "-9 px"
 
 msgctxt "#30292"
 msgid "-8px"
-msgstr ""
+msgstr "-8 px"
 
 msgctxt "#30293"
 msgid "-7px"
-msgstr ""
+msgstr "-7 px"
 
 msgctxt "#30294"
 msgid "-6px"
-msgstr ""
+msgstr "-6 px"
 
 msgctxt "#30295"
 msgid "-5px"
-msgstr ""
+msgstr "-5 px"
 
 msgctxt "#30296"
 msgid "-4px"
-msgstr ""
+msgstr "-4 px"
 
 msgctxt "#30297"
 msgid "-3px"
-msgstr ""
+msgstr "-3 px"
 
 msgctxt "#30298"
 msgid "-2px"
-msgstr ""
+msgstr "-2 px"
 
 msgctxt "#30299"
 msgid "-1px"
-msgstr ""
+msgstr "-1 px"
 
 msgctxt "#30300"
 msgid "+1px"
-msgstr ""
+msgstr "+1 px"
 
 msgctxt "#30301"
 msgid "+2px"
-msgstr ""
+msgstr "+2 px"
 
 msgctxt "#30302"
 msgid "+3px"
-msgstr ""
+msgstr "+3 px"
 
 msgctxt "#30303"
 msgid "+4px"
-msgstr ""
+msgstr "+4 px"
 
 msgctxt "#30304"
 msgid "+5px"
-msgstr ""
+msgstr "+5 px"
 
 msgctxt "#30305"
 msgid "+6px"
-msgstr ""
+msgstr "+6 px"
 
 msgctxt "#30306"
 msgid "+7px"
-msgstr ""
+msgstr "+7 px"
 
 msgctxt "#30307"
 msgid "+8px"
-msgstr ""
+msgstr "+8 px"
 
 msgctxt "#30308"
 msgid "+9px"
-msgstr ""
+msgstr "+9 px"
 
 msgctxt "#30309"
 msgid "+10px"
-msgstr ""
+msgstr "+10 px"
 
 msgctxt "#30310"
 msgid "+11px"
-msgstr ""
+msgstr "+11 px"
 
 msgctxt "#30311"
 msgid "+12px"
-msgstr ""
+msgstr "+12 px"
 
 msgctxt "#30312"
 msgid "Positive values move image to the right, negative values move image to the left. Only supported by the hardware renderers."
@@ -1211,323 +1211,323 @@ msgstr "Positiva värden flyttar bilden åt höger, negativa värden flyttar bil
 
 msgctxt "#30313"
 msgid "-40"
-msgstr ""
+msgstr "-40"
 
 msgctxt "#30314"
 msgid "-39"
-msgstr ""
+msgstr "-39"
 
 msgctxt "#30315"
 msgid "-38"
-msgstr ""
+msgstr "-38"
 
 msgctxt "#30316"
 msgid "-37"
-msgstr ""
+msgstr "-37"
 
 msgctxt "#30317"
 msgid "-36"
-msgstr ""
+msgstr "-36"
 
 msgctxt "#30318"
 msgid "-35"
-msgstr ""
+msgstr "-35"
 
 msgctxt "#30319"
 msgid "-34"
-msgstr ""
+msgstr "-34"
 
 msgctxt "#30320"
 msgid "-33"
-msgstr ""
+msgstr "-33"
 
 msgctxt "#30321"
 msgid "-32"
-msgstr ""
+msgstr "-32"
 
 msgctxt "#30322"
 msgid "-31"
-msgstr ""
+msgstr "-31"
 
 msgctxt "#30323"
 msgid "-30"
-msgstr ""
+msgstr "-30"
 
 msgctxt "#30324"
 msgid "-29"
-msgstr ""
+msgstr "-29"
 
 msgctxt "#30325"
 msgid "-28"
-msgstr ""
+msgstr "-28"
 
 msgctxt "#30326"
 msgid "-27"
-msgstr ""
+msgstr "-27"
 
 msgctxt "#30327"
 msgid "-26"
-msgstr ""
+msgstr "-26"
 
 msgctxt "#30328"
 msgid "-25"
-msgstr ""
+msgstr "-25"
 
 msgctxt "#30329"
 msgid "-24"
-msgstr ""
+msgstr "-24"
 
 msgctxt "#30330"
 msgid "-23"
-msgstr ""
+msgstr "-23"
 
 msgctxt "#30331"
 msgid "-22"
-msgstr ""
+msgstr "-22"
 
 msgctxt "#30332"
 msgid "-21"
-msgstr ""
+msgstr "-21"
 
 msgctxt "#30333"
 msgid "-20"
-msgstr ""
+msgstr "-20"
 
 msgctxt "#30334"
 msgid "-19"
-msgstr ""
+msgstr "-19"
 
 msgctxt "#30335"
 msgid "-18"
-msgstr ""
+msgstr "-18"
 
 msgctxt "#30336"
 msgid "-17"
-msgstr ""
+msgstr "-17"
 
 msgctxt "#30337"
 msgid "-16"
-msgstr ""
+msgstr "-16"
 
 msgctxt "#30338"
 msgid "-15"
-msgstr ""
+msgstr "-15"
 
 msgctxt "#30339"
 msgid "-14"
-msgstr ""
+msgstr "-14"
 
 msgctxt "#30340"
 msgid "-13"
-msgstr ""
+msgstr "-13"
 
 msgctxt "#30341"
 msgid "-12"
-msgstr ""
+msgstr "-12"
 
 msgctxt "#30342"
 msgid "-11"
-msgstr ""
+msgstr "-11"
 
 msgctxt "#30343"
 msgid "-10"
-msgstr ""
+msgstr "-10"
 
 msgctxt "#30344"
 msgid "-9"
-msgstr ""
+msgstr "-9"
 
 msgctxt "#30345"
 msgid "-8"
-msgstr ""
+msgstr "-8"
 
 msgctxt "#30346"
 msgid "-7"
-msgstr ""
+msgstr "-7"
 
 msgctxt "#30347"
 msgid "-6"
-msgstr ""
+msgstr "-6"
 
 msgctxt "#30348"
 msgid "-5"
-msgstr ""
+msgstr "-5"
 
 msgctxt "#30349"
 msgid "-4"
-msgstr ""
+msgstr "-4"
 
 msgctxt "#30350"
 msgid "-3"
-msgstr ""
+msgstr "-3"
 
 msgctxt "#30351"
 msgid "-2"
-msgstr ""
+msgstr "-2"
 
 msgctxt "#30352"
 msgid "-1"
-msgstr ""
+msgstr "-1"
 
 msgctxt "#30353"
 msgid "+1"
-msgstr ""
+msgstr "+1"
 
 msgctxt "#30354"
 msgid "+2"
-msgstr ""
+msgstr "+2"
 
 msgctxt "#30355"
 msgid "+3"
-msgstr ""
+msgstr "+3"
 
 msgctxt "#30356"
 msgid "+4"
-msgstr ""
+msgstr "+4"
 
 msgctxt "#30357"
 msgid "+5"
-msgstr ""
+msgstr "+5"
 
 msgctxt "#30358"
 msgid "+6"
-msgstr ""
+msgstr "+6"
 
 msgctxt "#30359"
 msgid "+7"
-msgstr ""
+msgstr "+7"
 
 msgctxt "#30360"
 msgid "+8"
-msgstr ""
+msgstr "+8"
 
 msgctxt "#30361"
 msgid "+9"
-msgstr ""
+msgstr "+9"
 
 msgctxt "#30362"
 msgid "+10"
-msgstr ""
+msgstr "+10"
 
 msgctxt "#30363"
 msgid "+11"
-msgstr ""
+msgstr "+11"
 
 msgctxt "#30364"
 msgid "+12"
-msgstr ""
+msgstr "+12"
 
 msgctxt "#30365"
 msgid "+13"
-msgstr ""
+msgstr "+13"
 
 msgctxt "#30366"
 msgid "+14"
-msgstr ""
+msgstr "+14"
 
 msgctxt "#30367"
 msgid "+15"
-msgstr ""
+msgstr "+15"
 
 msgctxt "#30368"
 msgid "+16"
-msgstr ""
+msgstr "+16"
 
 msgctxt "#30369"
 msgid "+17"
-msgstr ""
+msgstr "+17"
 
 msgctxt "#30370"
 msgid "+18"
-msgstr ""
+msgstr "+18"
 
 msgctxt "#30371"
 msgid "+19"
-msgstr ""
+msgstr "+19"
 
 msgctxt "#30372"
 msgid "+20"
-msgstr ""
+msgstr "+20"
 
 msgctxt "#30373"
 msgid "+21"
-msgstr ""
+msgstr "+21"
 
 msgctxt "#30374"
 msgid "+22"
-msgstr ""
+msgstr "+22"
 
 msgctxt "#30375"
 msgid "+23"
-msgstr ""
+msgstr "+23"
 
 msgctxt "#30376"
 msgid "+24"
-msgstr ""
+msgstr "+24"
 
 msgctxt "#30377"
 msgid "+25"
-msgstr ""
+msgstr "+25"
 
 msgctxt "#30378"
 msgid "+26"
-msgstr ""
+msgstr "+26"
 
 msgctxt "#30379"
 msgid "+27"
-msgstr ""
+msgstr "+27"
 
 msgctxt "#30380"
 msgid "+28"
-msgstr ""
+msgstr "+28"
 
 msgctxt "#30381"
 msgid "+29"
-msgstr ""
+msgstr "+29"
 
 msgctxt "#30382"
 msgid "+30"
-msgstr ""
+msgstr "+30"
 
 msgctxt "#30383"
 msgid "+31"
-msgstr ""
+msgstr "+31"
 
 msgctxt "#30384"
 msgid "+32"
-msgstr ""
+msgstr "+32"
 
 msgctxt "#30385"
 msgid "+33"
-msgstr ""
+msgstr "+33"
 
 msgctxt "#30386"
 msgid "+34"
-msgstr ""
+msgstr "+34"
 
 msgctxt "#30387"
 msgid "+35"
-msgstr ""
+msgstr "+35"
 
 msgctxt "#30388"
 msgid "+36"
-msgstr ""
+msgstr "+36"
 
 msgctxt "#30389"
 msgid "+37"
-msgstr ""
+msgstr "+37"
 
 msgctxt "#30390"
 msgid "+38"
-msgstr ""
+msgstr "+38"
 
 msgctxt "#30391"
 msgid "+39"
-msgstr ""
+msgstr "+39"
 
 msgctxt "#30392"
 msgid "+40"
-msgstr ""
+msgstr "+40"
 
 msgctxt "#30393"
 msgid "First displayed scan line when running NTSC content. Values greater than zero will reduce the height of output images by cropping pixels from the topmost edge. May be used to counteract letterboxing."
@@ -1535,167 +1535,167 @@ msgstr "Första visade skanningslinjen vid uppspelning av NTSC-innehåll. Värde
 
 msgctxt "#30394"
 msgid "0 (Default)"
-msgstr ""
+msgstr "0 (standard)"
 
 msgctxt "#30395"
 msgid "1"
-msgstr ""
+msgstr "1"
 
 msgctxt "#30396"
 msgid "2"
-msgstr ""
+msgstr "2"
 
 msgctxt "#30397"
 msgid "3"
-msgstr ""
+msgstr "3"
 
 msgctxt "#30398"
 msgid "4"
-msgstr ""
+msgstr "4"
 
 msgctxt "#30399"
 msgid "5"
-msgstr ""
+msgstr "5"
 
 msgctxt "#30400"
 msgid "6"
-msgstr ""
+msgstr "6"
 
 msgctxt "#30401"
 msgid "7"
-msgstr ""
+msgstr "7"
 
 msgctxt "#30402"
 msgid "8"
-msgstr ""
+msgstr "8"
 
 msgctxt "#30403"
 msgid "9"
-msgstr ""
+msgstr "9"
 
 msgctxt "#30404"
 msgid "10"
-msgstr ""
+msgstr "10"
 
 msgctxt "#30405"
 msgid "11"
-msgstr ""
+msgstr "11"
 
 msgctxt "#30406"
 msgid "12"
-msgstr ""
+msgstr "12"
 
 msgctxt "#30407"
 msgid "13"
-msgstr ""
+msgstr "13"
 
 msgctxt "#30408"
 msgid "14"
-msgstr ""
+msgstr "14"
 
 msgctxt "#30409"
 msgid "15"
-msgstr ""
+msgstr "15"
 
 msgctxt "#30410"
 msgid "16"
-msgstr ""
+msgstr "16"
 
 msgctxt "#30411"
 msgid "17"
-msgstr ""
+msgstr "17"
 
 msgctxt "#30412"
 msgid "18"
-msgstr ""
+msgstr "18"
 
 msgctxt "#30413"
 msgid "19"
-msgstr ""
+msgstr "19"
 
 msgctxt "#30414"
 msgid "20"
-msgstr ""
+msgstr "20"
 
 msgctxt "#30415"
 msgid "21"
-msgstr ""
+msgstr "21"
 
 msgctxt "#30416"
 msgid "22"
-msgstr ""
+msgstr "22"
 
 msgctxt "#30417"
 msgid "23"
-msgstr ""
+msgstr "23"
 
 msgctxt "#30418"
 msgid "24"
-msgstr ""
+msgstr "24"
 
 msgctxt "#30419"
 msgid "25"
-msgstr ""
+msgstr "25"
 
 msgctxt "#30420"
 msgid "26"
-msgstr ""
+msgstr "26"
 
 msgctxt "#30421"
 msgid "27"
-msgstr ""
+msgstr "27"
 
 msgctxt "#30422"
 msgid "28"
-msgstr ""
+msgstr "28"
 
 msgctxt "#30423"
 msgid "29"
-msgstr ""
+msgstr "29"
 
 msgctxt "#30424"
 msgid "30"
-msgstr ""
+msgstr "30"
 
 msgctxt "#30425"
 msgid "31"
-msgstr ""
+msgstr "31"
 
 msgctxt "#30426"
 msgid "32"
-msgstr ""
+msgstr "32"
 
 msgctxt "#30427"
 msgid "33"
-msgstr ""
+msgstr "33"
 
 msgctxt "#30428"
 msgid "34"
-msgstr ""
+msgstr "34"
 
 msgctxt "#30429"
 msgid "35"
-msgstr ""
+msgstr "35"
 
 msgctxt "#30430"
 msgid "36"
-msgstr ""
+msgstr "36"
 
 msgctxt "#30431"
 msgid "37"
-msgstr ""
+msgstr "37"
 
 msgctxt "#30432"
 msgid "38"
-msgstr ""
+msgstr "38"
 
 msgctxt "#30433"
 msgid "39"
-msgstr ""
+msgstr "39"
 
 msgctxt "#30434"
 msgid "40"
-msgstr ""
+msgstr "40"
 
 msgctxt "#30435"
 msgid "Last displayed scan line when running NTSC content. Values less than 239 will reduce the height of output images by cropping pixels from the bottommost edge. May be used to counteract letterboxing."
@@ -1707,119 +1707,119 @@ msgstr "239 (Standard)"
 
 msgctxt "#30437"
 msgid "210"
-msgstr ""
+msgstr "210"
 
 msgctxt "#30438"
 msgid "211"
-msgstr ""
+msgstr "211"
 
 msgctxt "#30439"
 msgid "212"
-msgstr ""
+msgstr "212"
 
 msgctxt "#30440"
 msgid "213"
-msgstr ""
+msgstr "213"
 
 msgctxt "#30441"
 msgid "214"
-msgstr ""
+msgstr "214"
 
 msgctxt "#30442"
 msgid "215"
-msgstr ""
+msgstr "215"
 
 msgctxt "#30443"
 msgid "216"
-msgstr ""
+msgstr "216"
 
 msgctxt "#30444"
 msgid "217"
-msgstr ""
+msgstr "217"
 
 msgctxt "#30445"
 msgid "218"
-msgstr ""
+msgstr "218"
 
 msgctxt "#30446"
 msgid "219"
-msgstr ""
+msgstr "219"
 
 msgctxt "#30447"
 msgid "220"
-msgstr ""
+msgstr "220"
 
 msgctxt "#30448"
 msgid "221"
-msgstr ""
+msgstr "221"
 
 msgctxt "#30449"
 msgid "222"
-msgstr ""
+msgstr "222"
 
 msgctxt "#30450"
 msgid "223"
-msgstr ""
+msgstr "223"
 
 msgctxt "#30451"
 msgid "224"
-msgstr ""
+msgstr "224"
 
 msgctxt "#30452"
 msgid "225"
-msgstr ""
+msgstr "225"
 
 msgctxt "#30453"
 msgid "226"
-msgstr ""
+msgstr "226"
 
 msgctxt "#30454"
 msgid "227"
-msgstr ""
+msgstr "227"
 
 msgctxt "#30455"
 msgid "228"
-msgstr ""
+msgstr "228"
 
 msgctxt "#30456"
 msgid "229"
-msgstr ""
+msgstr "229"
 
 msgctxt "#30457"
 msgid "230"
-msgstr ""
+msgstr "230"
 
 msgctxt "#30458"
 msgid "231"
-msgstr ""
+msgstr "231"
 
 msgctxt "#30459"
 msgid "232"
-msgstr ""
+msgstr "232"
 
 msgctxt "#30460"
 msgid "233"
-msgstr ""
+msgstr "233"
 
 msgctxt "#30461"
 msgid "234"
-msgstr ""
+msgstr "234"
 
 msgctxt "#30462"
 msgid "235"
-msgstr ""
+msgstr "235"
 
 msgctxt "#30463"
 msgid "236"
-msgstr ""
+msgstr "236"
 
 msgctxt "#30464"
 msgid "237"
-msgstr ""
+msgstr "237"
 
 msgctxt "#30465"
 msgid "238"
-msgstr ""
+msgstr "238"
 
 msgctxt "#30466"
 msgid "First displayed scan line when running PAL content. Values greater than zero will reduce the height of output images by cropping pixels from the topmost edge. May be used to counteract letterboxing."
@@ -1835,195 +1835,195 @@ msgstr "287 (Standard)"
 
 msgctxt "#30469"
 msgid "239"
-msgstr ""
+msgstr "239"
 
 msgctxt "#30470"
 msgid "240"
-msgstr ""
+msgstr "240"
 
 msgctxt "#30471"
 msgid "241"
-msgstr ""
+msgstr "241"
 
 msgctxt "#30472"
 msgid "242"
-msgstr ""
+msgstr "242"
 
 msgctxt "#30473"
 msgid "243"
-msgstr ""
+msgstr "243"
 
 msgctxt "#30474"
 msgid "244"
-msgstr ""
+msgstr "244"
 
 msgctxt "#30475"
 msgid "245"
-msgstr ""
+msgstr "245"
 
 msgctxt "#30476"
 msgid "246"
-msgstr ""
+msgstr "246"
 
 msgctxt "#30477"
 msgid "247"
-msgstr ""
+msgstr "247"
 
 msgctxt "#30478"
 msgid "248"
-msgstr ""
+msgstr "248"
 
 msgctxt "#30479"
 msgid "249"
-msgstr ""
+msgstr "249"
 
 msgctxt "#30480"
 msgid "250"
-msgstr ""
+msgstr "250"
 
 msgctxt "#30481"
 msgid "251"
-msgstr ""
+msgstr "251"
 
 msgctxt "#30482"
 msgid "252"
-msgstr ""
+msgstr "252"
 
 msgctxt "#30483"
 msgid "253"
-msgstr ""
+msgstr "253"
 
 msgctxt "#30484"
 msgid "254"
-msgstr ""
+msgstr "254"
 
 msgctxt "#30485"
 msgid "255"
-msgstr ""
+msgstr "255"
 
 msgctxt "#30486"
 msgid "256"
-msgstr ""
+msgstr "256"
 
 msgctxt "#30487"
 msgid "257"
-msgstr ""
+msgstr "257"
 
 msgctxt "#30488"
 msgid "258"
-msgstr ""
+msgstr "258"
 
 msgctxt "#30489"
 msgid "259"
-msgstr ""
+msgstr "259"
 
 msgctxt "#30490"
 msgid "260"
-msgstr ""
+msgstr "260"
 
 msgctxt "#30491"
 msgid "261"
-msgstr ""
+msgstr "261"
 
 msgctxt "#30492"
 msgid "262"
-msgstr ""
+msgstr "262"
 
 msgctxt "#30493"
 msgid "263"
-msgstr ""
+msgstr "263"
 
 msgctxt "#30494"
 msgid "264"
-msgstr ""
+msgstr "264"
 
 msgctxt "#30495"
 msgid "265"
-msgstr ""
+msgstr "265"
 
 msgctxt "#30496"
 msgid "266"
-msgstr ""
+msgstr "266"
 
 msgctxt "#30497"
 msgid "267"
-msgstr ""
+msgstr "267"
 
 msgctxt "#30498"
 msgid "268"
-msgstr ""
+msgstr "268"
 
 msgctxt "#30499"
 msgid "269"
-msgstr ""
+msgstr "269"
 
 msgctxt "#30500"
 msgid "270"
-msgstr ""
+msgstr "270"
 
 msgctxt "#30501"
 msgid "271"
-msgstr ""
+msgstr "271"
 
 msgctxt "#30502"
 msgid "272"
-msgstr ""
+msgstr "272"
 
 msgctxt "#30503"
 msgid "273"
-msgstr ""
+msgstr "273"
 
 msgctxt "#30504"
 msgid "274"
-msgstr ""
+msgstr "274"
 
 msgctxt "#30505"
 msgid "275"
-msgstr ""
+msgstr "275"
 
 msgctxt "#30506"
 msgid "276"
-msgstr ""
+msgstr "276"
 
 msgctxt "#30507"
 msgid "277"
-msgstr ""
+msgstr "277"
 
 msgctxt "#30508"
 msgid "278"
-msgstr ""
+msgstr "278"
 
 msgctxt "#30509"
 msgid "279"
-msgstr ""
+msgstr "279"
 
 msgctxt "#30510"
 msgid "280"
-msgstr ""
+msgstr "280"
 
 msgctxt "#30511"
 msgid "281"
-msgstr ""
+msgstr "281"
 
 msgctxt "#30512"
 msgid "282"
-msgstr ""
+msgstr "282"
 
 msgctxt "#30513"
 msgid "283"
-msgstr ""
+msgstr "283"
 
 msgctxt "#30514"
 msgid "284"
-msgstr ""
+msgstr "284"
 
 msgctxt "#30515"
 msgid "285"
-msgstr ""
+msgstr "285"
 
 msgctxt "#30516"
 msgid "286"
-msgstr ""
+msgstr "286"
 
 msgctxt "#30517"
 msgid "PGXP (Precision Geometry Transform Pipeline)"
@@ -2051,7 +2051,7 @@ msgstr "Dölj fler uppenbara fel i PGXP-operationer: värdet anger toleransen in
 
 msgctxt "#30523"
 msgid "0px"
-msgstr ""
+msgstr "0 px"
 
 msgctxt "#30524"
 msgid "Use PGXP's NCLIP implementation. Improves appearance by reducing holes in geometries with PGXP coordinates. Known to cause some games to lock up in various circumstances."
@@ -2063,7 +2063,7 @@ msgstr "Cachar PGXP-förbättrade vertexpositioner för återanvändning vid pol
 
 msgctxt "#30526"
 msgid "Replace native PSX affine texture mapping with perspective correct texture mapping. Eliminates position-dependent distortion and warping of textures, resulting in properly aligned textures. This option is applied only when PGXP Operation Mode is enabled. Supported by the hardware renderers and the software renderer."
-msgstr ""
+msgstr "Ersätt PSX:s inbyggda affina texturmappning med perspektivkorrekt texturmappning. Eliminerar positionsberoende förvrängning och skevning av texturer, vilket ger korrekt justerade texturer. Alternativet tillämpas endast när PGXP-driftläge är aktiverat. Stöds av hårdvarurenderarna och programvarurenderaren."
 
 msgctxt "#30527"
 msgid "On-Screen Display"
@@ -2111,43 +2111,43 @@ msgstr "Knappkombinationen som används för att växla mellan DIGITAL- och ANAL
 
 msgctxt "#30538"
 msgid "L1 + L2 + R1 + R2 + Start + Select"
-msgstr ""
+msgstr "L1 + L2 + R1 + R2 + Start + Select"
 
 msgctxt "#30539"
 msgid "L1 + R1 + Select"
-msgstr ""
+msgstr "L1 + R1 + Select"
 
 msgctxt "#30540"
 msgid "L1 + R1 + Start"
-msgstr ""
+msgstr "L1 + R1 + Start"
 
 msgctxt "#30541"
 msgid "L1 + R1 + L3"
-msgstr ""
+msgstr "L1 + R1 + L3"
 
 msgctxt "#30542"
 msgid "L1 + R1 + R3"
-msgstr ""
+msgstr "L1 + R1 + R3"
 
 msgctxt "#30543"
 msgid "L2 + R2 + Select"
-msgstr ""
+msgstr "L2 + R2 + Select"
 
 msgctxt "#30544"
 msgid "L2 + R2 + Start"
-msgstr ""
+msgstr "L2 + R2 + Start"
 
 msgctxt "#30545"
 msgid "L2 + R2 + L3"
-msgstr ""
+msgstr "L2 + R2 + L3"
 
 msgctxt "#30546"
 msgid "L2 + R2 + R3"
-msgstr ""
+msgstr "L2 + R2 + R3"
 
 msgctxt "#30547"
 msgid "L3 + R3"
-msgstr ""
+msgstr "L3 + R3"
 
 msgctxt "#30548"
 msgid "Hold time for the analog mode combo buttons."
@@ -2203,7 +2203,7 @@ msgstr "Rita en markör på skärmen när du använder enhetstyper för inmatnin
 
 msgctxt "#30561"
 msgid "disabled"
-msgstr ""
+msgstr "inaktiverad"
 
 msgctxt "#30562"
 msgid "Cross"
@@ -2231,7 +2231,7 @@ msgstr "Grön"
 
 msgctxt "#30568"
 msgid "Orange"
-msgstr ""
+msgstr "Orange"
 
 msgctxt "#30569"
 msgid "Yellow"
@@ -2239,7 +2239,7 @@ msgstr "Gul"
 
 msgctxt "#30570"
 msgid "Cyan"
-msgstr ""
+msgstr "Cyan"
 
 msgctxt "#30571"
 msgid "Pink"
@@ -2299,11 +2299,11 @@ msgstr "Format för sparat data som används för det vänstra minneskortfacket.
 
 msgctxt "#30585"
 msgid "Libretro"
-msgstr ""
+msgstr "Libretro"
 
 msgctxt "#30586"
 msgid "Mednafen"
-msgstr ""
+msgstr "Mednafen"
 
 msgctxt "#30587"
 msgid "Emulate a second memory card in the right memory card slot. Note: Some games require this option to be disabled for correct operation (e.g. Codename Tenka). Note: Memory Card Slot 2 uses the Mednafen (.mcr) save format. Restart required."
@@ -2319,95 +2319,95 @@ msgstr "Minneskortet är för närvarande isatt i den vänstra kortplatsen. Det 
 
 msgctxt "#30590"
 msgid "41"
-msgstr ""
+msgstr "41"
 
 msgctxt "#30591"
 msgid "42"
-msgstr ""
+msgstr "42"
 
 msgctxt "#30592"
 msgid "43"
-msgstr ""
+msgstr "43"
 
 msgctxt "#30593"
 msgid "44"
-msgstr ""
+msgstr "44"
 
 msgctxt "#30594"
 msgid "45"
-msgstr ""
+msgstr "45"
 
 msgctxt "#30595"
 msgid "46"
-msgstr ""
+msgstr "46"
 
 msgctxt "#30596"
 msgid "47"
-msgstr ""
+msgstr "47"
 
 msgctxt "#30597"
 msgid "48"
-msgstr ""
+msgstr "48"
 
 msgctxt "#30598"
 msgid "49"
-msgstr ""
+msgstr "49"
 
 msgctxt "#30599"
 msgid "50"
-msgstr ""
+msgstr "50"
 
 msgctxt "#30600"
 msgid "51"
-msgstr ""
+msgstr "51"
 
 msgctxt "#30601"
 msgid "52"
-msgstr ""
+msgstr "52"
 
 msgctxt "#30602"
 msgid "53"
-msgstr ""
+msgstr "53"
 
 msgctxt "#30603"
 msgid "54"
-msgstr ""
+msgstr "54"
 
 msgctxt "#30604"
 msgid "55"
-msgstr ""
+msgstr "55"
 
 msgctxt "#30605"
 msgid "56"
-msgstr ""
+msgstr "56"
 
 msgctxt "#30606"
 msgid "57"
-msgstr ""
+msgstr "57"
 
 msgctxt "#30607"
 msgid "58"
-msgstr ""
+msgstr "58"
 
 msgctxt "#30608"
 msgid "59"
-msgstr ""
+msgstr "59"
 
 msgctxt "#30609"
 msgid "60"
-msgstr ""
+msgstr "60"
 
 msgctxt "#30610"
 msgid "61"
-msgstr ""
+msgstr "61"
 
 msgctxt "#30611"
 msgid "62"
-msgstr ""
+msgstr "62"
 
 msgctxt "#30612"
 msgid "63"
-msgstr ""
+msgstr "63"
 
 msgctxt "#30613"
 msgid "Memory card currently loaded in the right slot. This option will only work if Memory Card Slot 2 is enabled."
@@ -2415,7 +2415,7 @@ msgstr "Minneskortet är för närvarande isatt i den högra kortplatsen. Det h�
 
 msgctxt "#30614"
 msgid "1 (Default)"
-msgstr ""
+msgstr "1 (standard)"
 
 msgctxt "#30615"
 msgid "Emulation Hacks"
@@ -2447,11 +2447,11 @@ msgstr "Bildförhållande som ska användas av Hack för bredbildsläge."
 
 msgctxt "#30622"
 msgid "SPU Silent Voice Optimization"
-msgstr ""
+msgstr "SPU-optimering av tysta röster"
 
 msgctxt "#30623"
 msgid "Skip the per-sample processing of voices whose envelope has fully released. Audio output is identical; the optimization automatically disables itself while the SPU IRQ is in use. Saves roughly 5-10% of frame time. Disable for fully accurate SPU register state."
-msgstr ""
+msgstr "Hoppa över bearbetning per sampel för röster vars envelop helt har släppt. Ljudutdata är identiska; optimeringen inaktiveras automatiskt medan SPU IRQ används. Sparar ungefär 5–10 % av bildrutetiden. Inaktivera för helt korrekt tillstånd för SPU-register."
 
 msgctxt "#30624"
 msgid "Dynamically recompile CPU instructions to native instructions. Much faster than interpreter, but CPU timing is less accurate, and may have bugs."
@@ -2475,7 +2475,7 @@ msgstr "Vissa spel kräver \"Fullständig\" invalidering, vissa kräver \"Endast
 
 msgctxt "#30629"
 msgid "Full"
-msgstr ""
+msgstr "Fullständig"
 
 msgctxt "#30630"
 msgid "DMA Only (Slightly Faster)"
@@ -2483,19 +2483,19 @@ msgstr "Endast DMA (lite snabbare)"
 
 msgctxt "#30631"
 msgid "Dynarec Cycles Per Instruction"
-msgstr ""
+msgstr "Dynarec-cykler per instruktion"
 
 msgctxt "#30632"
 msgid "Cycles the dynarec charges per CPU instruction. '2' is faster, but the emulated CPU appears half-speed to games that pace themselves against it - set '1' for games whose CD streaming stalls or hangs under the dynarec (e.g. Parasite Eve 2). The '1' setting charges memory accesses two cycles and everything else one, close to the real CPU."
-msgstr ""
+msgstr "Anger antalet cykler som dynarec räknar per CPU-instruktion. ”2” är snabbare, men den emulerade processorn verkar gå med halva hastigheten för spel som synkroniserar mot den. Välj ”1” för spel vars CD-strömning stannar eller hänger sig med dynarec (till exempel Parasite Eve 2). Inställningen ”1” räknar minnesåtkomster som två cykler och allt annat som en, nära den riktiga processorn."
 
 msgctxt "#30633"
 msgid "2 (Default)"
-msgstr ""
+msgstr "2 (standard)"
 
 msgctxt "#30634"
 msgid "1 (Accurate, Fixes Parasite Eve 2 etc.)"
-msgstr ""
+msgstr "1 (noggrann, åtgärdar Parasite Eve 2 med flera)"
 
 msgctxt "#30635"
 msgid "Max cycles run by CPU before a GPU/DMA/MDEC/Timer Update is checked, higher number will be faster, has much less impact on beetle interpreter than dynarec."
@@ -2507,59 +2507,59 @@ msgstr "128 (Standard)"
 
 msgctxt "#30637"
 msgid "384"
-msgstr ""
+msgstr "384"
 
 msgctxt "#30638"
 msgid "512"
-msgstr ""
+msgstr "512"
 
 msgctxt "#30639"
 msgid "640"
-msgstr ""
+msgstr "640"
 
 msgctxt "#30640"
 msgid "768"
-msgstr ""
+msgstr "768"
 
 msgctxt "#30641"
 msgid "896"
-msgstr ""
+msgstr "896"
 
 msgctxt "#30642"
 msgid "1024"
-msgstr ""
+msgstr "1024"
 
 msgctxt "#30643"
 msgid "1152"
-msgstr ""
+msgstr "1152"
 
 msgctxt "#30644"
 msgid "1280"
-msgstr ""
+msgstr "1280"
 
 msgctxt "#30645"
 msgid "1408"
-msgstr ""
+msgstr "1408"
 
 msgctxt "#30646"
 msgid "1536"
-msgstr ""
+msgstr "1536"
 
 msgctxt "#30647"
 msgid "1664"
-msgstr ""
+msgstr "1664"
 
 msgctxt "#30648"
 msgid "1792"
-msgstr ""
+msgstr "1792"
 
 msgctxt "#30649"
 msgid "1920"
-msgstr ""
+msgstr "1920"
 
 msgctxt "#30650"
 msgid "2048"
-msgstr ""
+msgstr "2048"
 
 msgctxt "#30651"
 msgid "Max SPU samples to run before a SPU Update is checked, higher number will be faster, but will cause sound glitches in some games with anything other than 1."
@@ -2567,27 +2567,27 @@ msgstr "Max SPU-samplingar som ska köras innan en SPU-uppdatering kontrolleras,
 
 msgctxt "#30652"
 msgid "Dynarec SP GP Hit RAM Optimization"
-msgstr ""
+msgstr "Dynarec-optimering för SP/GP-träffar i RAM"
 
 msgctxt "#30653"
 msgid "Enabled will generate faster code, but potentially crash, by assuming sp and gp registers always point to ram, disabled is more widely compatible"
-msgstr ""
+msgstr "Aktiverad genererar snabbare kod men kan orsaka en krasch genom att anta att SP- och GP-register alltid pekar på RAM. Inaktiverad är mer kompatibel"
 
 msgctxt "#30654"
 msgid "Compatibility Settings"
-msgstr ""
+msgstr "Kompatibilitetsinställningar"
 
 msgctxt "#30655"
 msgid "Apply compatibility settings per game and per setting. Disable to allow user-selected settings to override them."
-msgstr ""
+msgstr "Tillämpa kompatibilitetsinställningar per spel och inställning. Inaktivera för att låta användarvalda inställningar åsidosätta dem."
 
 msgctxt "#30656"
 msgid "Enabled (Recommended)"
-msgstr ""
+msgstr "Aktiverad (rekommenderas)"
 
 msgctxt "#30657"
 msgid "Disabled (Allow Overrides)"
-msgstr ""
+msgstr "Inaktiverad (tillåt åsidosättningar)"
 
 #~ msgctxt "#30005"
 #~ msgid "Wireframe Mode (Debug)"
