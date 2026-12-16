@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.beetle-psx\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2019-08-24 22:21i\n"
-"PO-Revision-Date: 2026-12-15 12:21+0000\n"
+"PO-Revision-Date: 2026-12-16 15:38+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-beetle-psx-hw/es_es/>\n"
 "Language: es_es\n"
@@ -27,51 +27,51 @@ msgstr "Beetle PSX es el módulo para PlayStation de Beetle, una adaptación de 
 
 msgctxt "#30001"
 msgid "Internal GPU Resolution"
-msgstr "Resolución interna de la GPU"
+msgstr "Resolución Interna de la GPU"
 
 msgctxt "#30002"
 msgid "Internal Color Depth"
-msgstr "Profundidad de color interna"
+msgstr "Profundidad de Color Interna"
 
 msgctxt "#30003"
 msgid "Dithering Pattern"
-msgstr "Patrón de difuminado"
+msgstr "Patrón de Difuminado"
 
 msgctxt "#30004"
 msgid "Texture Filtering"
-msgstr "Filtrado de textura"
+msgstr "Filtrado de Textura"
 
 msgctxt "#30007"
 msgid "Display Internal FPS"
-msgstr "Mostrar FPS internos"
+msgstr "Mostrar FPS Internos"
 
 msgctxt "#30008"
 msgid "Display Full VRAM (Debug)"
-msgstr "Mostrar VRAM completa (depuración)"
+msgstr "Mostrar VRAM Completa (Depuración)"
 
 msgctxt "#30009"
 msgid "Analog Self-Calibration"
-msgstr "Autocalibración analógica"
+msgstr "Autocalibración Analógica"
 
 msgctxt "#30011"
 msgid "DualShock Analog Mode Combo"
-msgstr "Combo de modo analógico DualShock"
+msgstr "Combo de Modo Analógico DualShock"
 
 msgctxt "#30012"
 msgid "DualShock Analog Mode Combo Hold Delay"
-msgstr "Retardo de retención del combo del modo analógico DualShock"
+msgstr "Retardo de Retención del Combo del Modo Analógico DualShock"
 
 msgctxt "#30015"
 msgid "Gun Input Mode"
-msgstr "Modo de entrada de pistola"
+msgstr "Modo de Entrada de Pistola"
 
 msgctxt "#30016"
 msgid "Gun Cursor"
-msgstr "Cursor de pistola"
+msgstr "Cursor de Pistola"
 
 msgctxt "#30019"
 msgid "Mouse Sensitivity"
-msgstr "Sensibilidad del ratón"
+msgstr "Sensibilidad del Ratón"
 
 msgctxt "#30020"
 msgid "neGcon Twist Response"
@@ -83,39 +83,39 @@ msgstr "Zona muerta de giro neGcon"
 
 msgctxt "#30027"
 msgid "PGXP Operation Mode"
-msgstr "Modo de funcionamiento PGXP"
+msgstr "Modo de Funcionamiento PGXP"
 
 msgctxt "#30028"
 msgid "PGXP 2D Geometry Tolerance"
-msgstr "Tolerancia de geometría 2D PGXP"
+msgstr "Tolerancia de Geometría 2D PGXP"
 
 msgctxt "#30029"
 msgid "PGXP Primitive Culling"
-msgstr "Eliminación selectiva de primitivos PGXP"
+msgstr "Eliminación Selectiva de Primitivos PGXP"
 
 msgctxt "#30030"
 msgid "PGXP Vertex Cache"
-msgstr "Caché de vértices PGXP"
+msgstr "Caché de Vértices PGXP"
 
 msgctxt "#30031"
 msgid "PGXP Perspective Correct Texturing"
-msgstr "Texturizado con corrección de perspectiva PGXP"
+msgstr "Texturizado con Corrección de Perspectiva PGXP"
 
 msgctxt "#30032"
 msgid "Line-to-Quad Hack"
-msgstr "Hack de línea a cuadrado"
+msgstr "Hack de Línea a Cuadrado"
 
 msgctxt "#30033"
 msgid "Widescreen Mode Hack"
-msgstr "Hack del modo panorámico"
+msgstr "Hack del Modo Panorámico"
 
 msgctxt "#30034"
 msgid "Widescreen Mode Hack Aspect Ratio"
-msgstr "Relación de aspecto del hack del modo panorámico"
+msgstr "Relación de Aspecto del Hack del Modo Panorámico"
 
 msgctxt "#30035"
 msgid "CPU Frequency Scaling (Overclock)"
-msgstr "Escalado de frecuencia de la CPU (overclock)"
+msgstr "Escalado de Frecuencia de la CPU (Overclock)"
 
 msgctxt "#30036"
 msgid "GTE Overclock"
@@ -127,7 +127,7 @@ msgstr "Saltar BIOS"
 
 msgctxt "#30040"
 msgid "Software Framebuffer"
-msgstr "Framebuffer por software"
+msgstr "Framebuffer por Software"
 
 msgctxt "#30041"
 msgid "CPU Dynarec"
@@ -135,79 +135,79 @@ msgstr "CPU Dynarec"
 
 msgctxt "#30042"
 msgid "Dynarec Code Invalidation"
-msgstr "Invalidación de código del dynarec"
+msgstr "Invalidación de Código del Dynarec"
 
 msgctxt "#30043"
 msgid "Dynarec DMA/GPU/MDEC/Timer Event Cycles"
-msgstr "Ciclos de eventos DMA/GPU/MDEC/Temporizador del dynarec"
+msgstr "Ciclos de Eventos DMA/GPU/MDEC/Temporizador del Dynarec"
 
 msgctxt "#30044"
 msgid "Dynarec SPU Samples"
-msgstr "Muestras de SPU del dynarec"
+msgstr "Muestras de SPU del Dynarec"
 
 msgctxt "#30045"
 msgid "Core-Reported FPS Timing"
-msgstr "Tiempos de FPS informados por el núcleo"
+msgstr "Tiempos de FPS Informados por el Núcleo"
 
 msgctxt "#30047"
 msgid "Crop Overscan"
-msgstr "Recortar overscan"
+msgstr "Recortar Overscan"
 
 msgctxt "#30048"
 msgid "Additional Cropping"
-msgstr "Recorte adicional"
+msgstr "Recorte Adicional"
 
 msgctxt "#30049"
 msgid "Offset Cropped Image"
-msgstr "Desplazar imagen recortada"
+msgstr "Desplazar Imagen Recortada"
 
 msgctxt "#30050"
 msgid "Horizontal Image Offset (GPU Cycles)"
-msgstr "Desplazamiento horizontal de imagen (ciclos de GPU)"
+msgstr "Desplazamiento Horizontal de Imagen (Ciclos de GPU)"
 
 msgctxt "#30051"
 msgid "GPU Rasterizer Overclock"
-msgstr "Acelerar el rasterizador de la GPU"
+msgstr "Acelerar el Rasterizador de la GPU"
 
 msgctxt "#30052"
 msgid "Core Aspect Ratio"
-msgstr "Relación de aspecto del núcleo"
+msgstr "Relación de Aspecto del Núcleo"
 
 msgctxt "#30053"
 msgid "Initial Scan Line - NTSC"
-msgstr "Línea de barrido inicial en formato NTSC"
+msgstr "Línea de Barrido Inicial en Formato NTSC"
 
 msgctxt "#30054"
 msgid "Last Scan Line - NTSC"
-msgstr "Línea de barrido final en formato NTSC"
+msgstr "Línea de Barrido Final en Formato NTSC"
 
 msgctxt "#30055"
 msgid "Initial Scan Line - PAL"
-msgstr "Línea de barrido inicial en formato PAL"
+msgstr "Línea de Barrido Inicial en Formato PAL"
 
 msgctxt "#30056"
 msgid "Last Scan Line - PAL"
-msgstr "Línea de barrido final en formato PAL"
+msgstr "Línea de Barrido Final en Formato PAL"
 
 msgctxt "#30058"
 msgid "CD Loading Speed"
-msgstr "Velocidad de lectura del CD"
+msgstr "Velocidad de Lectura del CD"
 
 msgctxt "#30059"
 msgid "DualShock Analog Mode Toggle"
-msgstr "Alternar modo analógico del DualShock"
+msgstr "Alternar Modo Analógico del DualShock"
 
 msgctxt "#30060"
 msgid "Display OSD Messages"
-msgstr "Mostrar mensajes en pantalla"
+msgstr "Mostrar Mensajes en Pantalla"
 
 msgctxt "#30061"
 msgid "Deinterlace Method"
-msgstr "Método de desentrelazado"
+msgstr "Método de Desentrelazado"
 
 msgctxt "#30062"
 msgid "CD Access Method"
-msgstr "Método de acceso al CD"
+msgstr "Método de Acceso al CD"
 
 msgctxt "#30063"
 msgid "Override BIOS"
@@ -219,23 +219,23 @@ msgstr "Renderizador"
 
 msgctxt "#30065"
 msgid "Multitap on Port 1"
-msgstr "Multitap del puerto 1"
+msgstr "Multitap del Puerto 1"
 
 msgctxt "#30066"
 msgid "Multitap on Port 2"
-msgstr "Multitap del puerto 2"
+msgstr "Multitap del Puerto 2"
 
 msgctxt "#30067"
 msgid "Gun Crosshair Color: Port 1"
-msgstr "Color de punto de mira de pistola: puerto 1"
+msgstr "Color de Punto de Mira de Pistola: Puerto 1"
 
 msgctxt "#30068"
 msgid "Gun Crosshair Color: Port 2"
-msgstr "Color de punto de mira de pistola: puerto 2"
+msgstr "Color de Punto de Mira de Pistola: Puerto 2"
 
 msgctxt "#30069"
 msgid "Memory Card Method"
-msgstr "Método de guardado de Memory Cards"
+msgstr "Método de Guardado de Memory Cards"
 
 msgctxt "#30070"
 msgid "Memory Card Slot 2"
@@ -243,27 +243,27 @@ msgstr "Ranura para Memory Card 2"
 
 msgctxt "#30071"
 msgid "Shared Memory Cards"
-msgstr "Memory Cards compartidas"
+msgstr "Memory Cards Compartidas"
 
 msgctxt "#30072"
 msgid "Memory Card Slot 1 Index"
-msgstr "Índice de la Memory Card de la ranura 1"
+msgstr "Índice de la Memory Card de la Ranura 1"
 
 msgctxt "#30073"
 msgid "Memory Card Slot 2 Index"
-msgstr "Índice de la Memory Card de la ranura 2"
+msgstr "Índice de la Memory Card de la Ranura 2"
 
 msgctxt "#30074"
 msgid "Frame Duping"
-msgstr "Duplicado de fotogramas"
+msgstr "Duplicado de Fotogramas"
 
 msgctxt "#30075"
 msgid "PAL Video Timing Override"
-msgstr "Anular velocidad de vídeo PAL"
+msgstr "Anular Velocidad de Vídeo PAL"
 
 msgctxt "#30076"
 msgid "System Region"
-msgstr "Región del sistema"
+msgstr "Región del Sistema"
 
 msgctxt "#30077"
 msgid "System"
@@ -279,7 +279,7 @@ msgstr "Aumenta (o disminuye) la velocidad del reloj emulado de la CPU de PSX. U
 
 msgctxt "#30080"
 msgid "100% (Native)"
-msgstr "100 % (nativa)"
+msgstr "100% (Nativa)"
 
 msgctxt "#30081"
 msgid "50%"
@@ -567,7 +567,7 @@ msgstr "Aumenta la velocidad del rasterizador 2D incluido en la GPU emulada de P
 
 msgctxt "#30152"
 msgid "1x (Native)"
-msgstr "1x (nativa)"
+msgstr "1x (Nativa)"
 
 msgctxt "#30153"
 msgid "2x"
@@ -611,11 +611,11 @@ msgstr "Precacheado"
 
 msgctxt "#30163"
 msgid "Values higher than '2x (Native)' can greatly reduce in-game loading times, but may introduce timing errors. Some games may not function properly above a certain value."
-msgstr "Un valor superior a '2x (nativa)' puede reducir en gran medida los tiempos de carga de los juegos, pero produciendo errores de sincronía. Algunos juegos podrían no funcionar correctamente si este valor es superior a cierta cifra."
+msgstr "Un valor superior a '2x (Nativa)' puede reducir en gran medida los tiempos de carga de los juegos, pero produciendo errores de sincronía. Algunos juegos podrían no funcionar correctamente si este valor es superior a cierta cifra."
 
 msgctxt "#30164"
 msgid "2x (Native)"
-msgstr "2x (nativa)"
+msgstr "2x (Nativa)"
 
 msgctxt "#30165"
 msgid "6x"
@@ -643,11 +643,11 @@ msgstr "Reemplaza la BIOS correspondiente a la región del contenido con una de 
 
 msgctxt "#30171"
 msgid "PSP PS1 BIOS"
-msgstr "BIOS de PS1 usada en PSP"
+msgstr "BIOS de PS1 Usada en PSP"
 
 msgctxt "#30172"
 msgid "PS3 PS1 BIOS"
-msgstr "BIOS de PS1 usada en PS3"
+msgstr "BIOS de PS1 Usada en PS3"
 
 msgctxt "#30173"
 msgid "OpenBIOS"
@@ -683,7 +683,7 @@ msgstr "Cambia las opciones de relación de aspecto, recorte de imagen, filtros 
 
 msgctxt "#30181"
 msgid "Resolutions higher than '1x (Native)' improve fidelity of 3D models at the expense of increased performance requirements. 2D elements are generally unaffected by this setting."
-msgstr "Toda resolución superior a '1x (nativa)' mejorará la fidelidad de los modelos 3D a costa de aumentar los requisitos de rendimiento. Los elementos 2D no suelen verse afectados por este ajuste."
+msgstr "Toda resolución superior a '1x (Nativa)' mejorará la fidelidad de los modelos 3D a costa de aumentar los requisitos de rendimiento. Los elementos 2D no suelen verse afectados por este ajuste."
 
 msgctxt "#30182"
 msgid "The software renderer is the most accurate but has steep performance requirements when running at increased internal GPU resolutions. The hardware renderers, while less accurate, improve performance over the software renderer at increased internal resolutions and enable various graphical enhancements. 'Hardware (Auto)' automatically selects the Vulkan or OpenGL renderer, depending upon the current libretro frontend video driver. If the provided video driver is not Vulkan or OpenGL 3.3-compatible, then the core will fall back to the software renderer. Restart required."
@@ -691,7 +691,7 @@ msgstr "El renderizador por software es el más preciso, pero sus requisitos son
 
 msgctxt "#30183"
 msgid "Hardware (Auto)"
-msgstr "Hardware (automático)"
+msgstr "Hardware (Automático)"
 
 msgctxt "#30184"
 msgid "Hardware (OpenGL)"
@@ -707,55 +707,55 @@ msgstr "Permite emular con precisión los efectos del framebuffer (p. ej.: desen
 
 msgctxt "#30187"
 msgid "Color Format"
-msgstr "Formato de color"
+msgstr "Formato de Color"
 
 msgctxt "#30188"
 msgid "Selects the output color depth. '24-bit (Standard)' is the historical 8-bit-per-channel output. '30-bit Color (HDR)' outputs 10-bit-per-channel, PQ-encoded Rec.2020 (HDR10) for display on an HDR-capable screen: the renderer already carries more than 8 bits of internal precision, so this both reduces banding on upscaled gradients and lets emissive content sit above SDR white. Takes effect with the Vulkan and OpenGL hardware renderers and requires frontend HDR support; it falls back to 24-bit on the Software renderer or when the frontend cannot present HDR10. Restart required."
-msgstr "Selecciona la profundidad de color de salida. '24 bits (estándar)' es la salida histórica de 8 bits por canal. 'Color de 30 bits (HDR)' genera 10 bits por canal en Rec.2020 con codificación PQ (HDR10) para mostrarse en una pantalla compatible con HDR: el renderizador ya trabaja internamente con más de 8 bits de precisión, así que esto reduce las bandas en los degradados escalados y permite que el contenido emisivo supere el blanco SDR. Funciona con los renderizadores por hardware Vulkan y OpenGL y requiere que el front-end sea compatible con HDR; vuelve a 24 bits con el renderizador por software o cuando el front-end no puede mostrar HDR10. Es necesario reiniciar."
+msgstr "Selecciona la profundidad de color de salida. '24 bits (Estándar)' es la salida histórica de 8 bits por canal. 'Color de 30 Bits (HDR)' genera 10 bits por canal en Rec.2020 con codificación PQ (HDR10) para mostrarse en una pantalla compatible con HDR: el renderizador ya trabaja internamente con más de 8 bits de precisión, así que esto reduce las bandas en los degradados escalados y permite que el contenido emisivo supere el blanco SDR. Funciona con los renderizadores por hardware Vulkan y OpenGL y requiere que el front-end sea compatible con HDR; vuelve a 24 bits con el renderizador por software o cuando el front-end no puede mostrar HDR10. Es necesario reiniciar."
 
 msgctxt "#30189"
 msgid "24-bit (Standard)"
-msgstr "24 bits (estándar)"
+msgstr "24 bits (Estándar)"
 
 msgctxt "#30190"
 msgid "30-bit Color (HDR)"
-msgstr "Color de 30 bits (HDR)"
+msgstr "Color de 30 Bits (HDR)"
 
 msgctxt "#30191"
 msgid "HDR Highlight Roll-Off"
-msgstr "Compresión de altas luces HDR"
+msgstr "Compresión de Altas Luces HDR"
 
 msgctxt "#30192"
 msgid "Selects how additive highlights that rise above SDR white are compressed toward the HDR peak, when 'Color Format' is set to '30-bit Color (HDR)'. 'Reinhard (Soft Knee)' is a gentle, gradual roll-off. 'ACES (Filmic)' uses a shoulder that rises faster and reaches the peak sooner, giving punchier highlights. Only affects over-white emissive/additive content on the hardware-renderer HDR path; ordinary colour and everything in the standard range are identical either way. Has no effect on the Software renderer or in 24-bit mode."
-msgstr "Selecciona cómo se comprimen hacia el pico HDR las altas luces aditivas que superan el blanco SDR cuando 'Formato de color' está configurado como 'Color de 30 bits (HDR)'. 'Reinhard (codo suave)' aplica una compresión suave y gradual. 'ACES (fílmico)' usa una curva que sube más rápido y alcanza antes el pico, con altas luces más intensas. Solo afecta al contenido emisivo/aditivo que supera el blanco en la ruta HDR de los renderizadores por hardware; los colores normales y todo lo que está en el rango estándar quedan idénticos en ambos casos. No tiene efecto con el renderizador por software ni en el modo de 24 bits."
+msgstr "Selecciona cómo se comprimen hacia el pico HDR las altas luces aditivas que superan el blanco SDR cuando 'Formato de Color' está configurado como 'Color de 30 Bits (HDR)'. 'Reinhard (Codo Suave)' aplica una compresión suave y gradual. 'ACES (Fílmico)' usa una curva que sube más rápido y alcanza antes el pico, con altas luces más intensas. Solo afecta al contenido emisivo/aditivo que supera el blanco en la ruta HDR de los renderizadores por hardware; los colores normales y todo lo que está en el rango estándar quedan idénticos en ambos casos. No tiene efecto con el renderizador por software ni en el modo de 24 bits."
 
 msgctxt "#30193"
 msgid "Reinhard (Soft Knee)"
-msgstr "Reinhard (codo suave)"
+msgstr "Reinhard (Codo Suave)"
 
 msgctxt "#30194"
 msgid "ACES (Filmic)"
-msgstr "ACES (fílmico)"
+msgstr "ACES (Fílmico)"
 
 msgctxt "#30195"
 msgid "Source Colour Primaries"
-msgstr "Primarios de color de origen"
+msgstr "Primarios de Color de Origen"
 
 msgctxt "#30196"
 msgid "Selects the chromaticities the game's colours are interpreted against. PSX content was not authored on a modern Rec.709 display, and which real colours a given RGB value stands for depends on the monitor it was made on. This is independent of 'Analog Video Cable' - primaries belong to the authoring display, not the wire - so it applies to RGB output as well. 'Rec.709' (default) leaves the picture matching the 24-bit path. 'SMPTE-C' is the NTSC-era studio standard and shifts colour by around 6%. 'EBU' is the PAL equivalent and differs from Rec.709 in green alone, by about 4%. 'NTSC 1953' is the original FCC standard, dramatically wider - its green sits 40% outside Rec.709 and is only representable at all on a wide-gamut HDR display. 'Auto' picks SMPTE-C or EBU from the disc region. Works in 24-bit mode too, though every option maps some colours outside Rec.709 and a standard display clips those - 'NTSC 1953' in particular only shows properly on a wide-gamut HDR screen."
-msgstr "Selecciona las cromaticidades con las que se interpretan los colores del juego. El contenido de PSX no se creó en una pantalla Rec.709 moderna, y los colores reales que representa un valor RGB dependen del monitor en el que se hizo. Esto es independiente de 'Cable de vídeo analógico' (los primarios pertenecen a la pantalla en la que se creó el contenido, no al cable), así que también se aplica a la salida RGB. 'Rec.709' (por defecto) mantiene la imagen igual que en la ruta de 24 bits. 'SMPTE-C' es el estándar de estudio de la época NTSC y desplaza el color en torno a un 6 %. 'EBU' es el equivalente PAL y solo se diferencia de Rec.709 en el verde, en aproximadamente un 4 %. 'NTSC 1953' es el estándar original de la FCC, mucho más amplio: su verde queda un 40 % fuera de Rec.709 y solo se puede representar en una pantalla HDR de gama amplia. 'Automático' elige SMPTE-C o EBU según la región del disco. También funciona en el modo de 24 bits, aunque todas las opciones llevan algunos colores fuera de Rec.709 y una pantalla estándar los recorta; en particular, 'NTSC 1953' solo se ve correctamente en una pantalla HDR de gama amplia."
+msgstr "Selecciona las cromaticidades con las que se interpretan los colores del juego. El contenido de PSX no se creó en una pantalla Rec.709 moderna, y los colores reales que representa un valor RGB dependen del monitor en el que se hizo. Esto es independiente de 'Cable de Vídeo Analógico' (los primarios pertenecen a la pantalla en la que se creó el contenido, no al cable), así que también se aplica a la salida RGB. 'Rec.709' (por defecto) mantiene la imagen igual que en la ruta de 24 bits. 'SMPTE-C' es el estándar de estudio de la época NTSC y desplaza el color en torno a un 6%. 'EBU' es el equivalente PAL y solo se diferencia de Rec.709 en el verde, en aproximadamente un 4%. 'NTSC 1953' es el estándar original de la FCC, mucho más amplio: su verde queda un 40% fuera de Rec.709 y solo se puede representar en una pantalla HDR de gama amplia. 'Automático' elige SMPTE-C o EBU según la región del disco. También funciona en el modo de 24 bits, aunque todas las opciones llevan algunos colores fuera de Rec.709 y una pantalla estándar los recorta; en particular, 'NTSC 1953' solo se ve correctamente en una pantalla HDR de gama amplia."
 
 msgctxt "#30197"
 msgid "Rec.709 (Match 24-bit)"
-msgstr "Rec.709 (igual que 24 bits)"
+msgstr "Rec.709 (Igual que 24 Bits)"
 
 msgctxt "#30198"
 msgid "Auto (By Region)"
-msgstr "Automático (según la región)"
+msgstr "Automático (Según la Región)"
 
 msgctxt "#30199"
 msgid "SMPTE-C (NTSC Studio)"
-msgstr "SMPTE-C (estudio NTSC)"
+msgstr "SMPTE-C (Estudio NTSC)"
 
 msgctxt "#30200"
 msgid "EBU (PAL)"
@@ -763,39 +763,39 @@ msgstr "EBU (PAL)"
 
 msgctxt "#30201"
 msgid "NTSC 1953 (Wide)"
-msgstr "NTSC 1953 (amplio)"
+msgstr "NTSC 1953 (Amplio)"
 
 msgctxt "#30202"
 msgid "NTSC Black Setup"
-msgstr "Nivel de negro NTSC"
+msgstr "Nivel de Negro NTSC"
 
 msgctxt "#30203"
 msgid "Simulates a mismatch in where black sits in the signal. NTSC-M, as used in North America, places black 7.5 IRE above blanking; NTSC-J in Japan and PAL everywhere else place it at 0. A console and television from the same market cancel out and look correct, so this does nothing by default - it only matters when a disc crossed between them, which is the better documented difference between NTSC-J and NTSC-M hardware. 'Lifted' reads a North American signal without the compensation, raising black to about 7.5% so the picture looks washed out. 'Crushed' reads a Japanese signal as though it carried the pedestal, clipping everything below 7.5% to black and raising contrast. Only affects 'Analog Video Cable' modes other than RGB, which carries no pedestal, and has no effect on PAL discs."
-msgstr "Simula una discrepancia en la posición del negro dentro de la señal. NTSC-M, usado en Norteamérica, sitúa el negro 7.5 IRE por encima del nivel de borrado; NTSC-J en Japón y PAL en el resto del mundo lo sitúan en 0. Una consola y un televisor del mismo mercado se compensan entre sí y se ven correctamente, por lo que esta opción no hace nada por defecto: solo importa cuando un disco pasaba de un mercado a otro, que es la diferencia mejor documentada entre el hardware NTSC-J y NTSC-M. 'Elevado' interpreta una señal norteamericana sin la compensación y sube el negro a aproximadamente un 7.5 %, por lo que la imagen se ve desvaída. 'Aplastado' interpreta una señal japonesa como si llevara el pedestal, recorta a negro todo lo que esté por debajo del 7.5 % y aumenta el contraste. Solo afecta a los modos de 'Cable de vídeo analógico' distintos de RGB, que no lleva pedestal, y no tiene efecto en los discos PAL."
+msgstr "Simula una discrepancia en la posición del negro dentro de la señal. NTSC-M, usado en Norteamérica, sitúa el negro 7.5 IRE por encima del nivel de borrado; NTSC-J en Japón y PAL en el resto del mundo lo sitúan en 0. Una consola y un televisor del mismo mercado se compensan entre sí y se ven correctamente, por lo que esta opción no hace nada por defecto: solo importa cuando un disco pasaba de un mercado a otro, que es la diferencia mejor documentada entre el hardware NTSC-J y NTSC-M. 'Elevado' interpreta una señal norteamericana sin la compensación y sube el negro a aproximadamente un 7.5%, por lo que la imagen se ve desvaída. 'Aplastado' interpreta una señal japonesa como si llevara el pedestal, recorta a negro todo lo que esté por debajo del 7.5% y aumenta el contraste. Solo afecta a los modos de 'Cable de Vídeo Analógico' distintos de RGB, que no lleva pedestal, y no tiene efecto en los discos PAL."
 
 msgctxt "#30204"
 msgid "Matched (No Shift)"
-msgstr "Coincidente (sin desplazamiento)"
+msgstr "Coincidente (Sin Desplazamiento)"
 
 msgctxt "#30205"
 msgid "Lifted (NTSC-M Signal, 0 IRE Display)"
-msgstr "Elevado (señal NTSC-M, pantalla 0 IRE)"
+msgstr "Elevado (Señal NTSC-M, Pantalla 0 IRE)"
 
 msgctxt "#30206"
 msgid "Crushed (NTSC-J Signal, 7.5 IRE Display)"
-msgstr "Aplastado (señal NTSC-J, pantalla 7.5 IRE)"
+msgstr "Aplastado (Señal NTSC-J, Pantalla 7.5 IRE)"
 
 msgctxt "#30207"
 msgid "Analog Carrier Phase Error"
-msgstr "Error de fase de la portadora analógica"
+msgstr "Error de Fase de la Portadora Analógica"
 
 msgctxt "#30208"
 msgid "Misaligns the decoder's colour carrier by the given number of degrees, as a mistuned or drifting television would be. Zero on a direct cable; a real effect over RF, where the modulator and channel introduce it. The two systems fail very differently, which is the point: on NTSC the whole picture shifts hue and stays shifted, while on PAL the error lands opposite on alternate lines and the decoder's delay line averages most of it back out, trading a little saturation for it. Only affects 'Analog Video Cable' modes other than RGB."
-msgstr "Desalinea la portadora de color del decodificador el número de grados indicado, como ocurriría con un televisor mal sintonizado o que se desajusta. Es cero con un cable directo, pero es un efecto real por RF, donde lo introducen el modulador y el canal. Los dos sistemas fallan de forma muy distinta, y precisamente de eso se trata: en NTSC toda la imagen cambia de tono y se queda así, mientras que en PAL el error se invierte en líneas alternas y la línea de retardo del decodificador compensa la mayor parte a cambio de perder algo de saturación. Solo afecta a los modos de 'Cable de vídeo analógico' distintos de RGB."
+msgstr "Desalinea la portadora de color del decodificador el número de grados indicado, como ocurriría con un televisor mal sintonizado o que se desajusta. Es cero con un cable directo, pero es un efecto real por RF, donde lo introducen el modulador y el canal. Los dos sistemas fallan de forma muy distinta, y precisamente de eso se trata: en NTSC toda la imagen cambia de tono y se queda así, mientras que en PAL el error se invierte en líneas alternas y la línea de retardo del decodificador compensa la mayor parte a cambio de perder algo de saturación. Solo afecta a los modos de 'Cable de Vídeo Analógico' distintos de RGB."
 
 msgctxt "#30209"
 msgid "Off"
-msgstr "Desactivado"
+msgstr "Apagado"
 
 msgctxt "#30210"
 msgid "5 degrees"
@@ -815,15 +815,15 @@ msgstr "45 grados"
 
 msgctxt "#30214"
 msgid "Analog Video Cable"
-msgstr "Cable de vídeo analógico"
+msgstr "Cable de Vídeo Analógico"
 
 msgctxt "#30215"
 msgid "Simulates the cable between the console and the television, including the colour encoding and the television's decoder. 'No Simulation' switches the chain off entirely and hands the framebuffer straight to the display (default). 'RGB (SCART)' is the sharpest output the PSX could produce: the multi-out carries analog RGB, so nothing is modulated and none of the encoding artifacts below can occur - but it is still an analog wire, so it is band-limited by the console's video amplifier and the set's input stage rather than being infinitely sharp. 'S-Video' band-limits colour heavily but keeps luma and colour on separate wires, so fine detail stays clean. 'Composite' sums them onto one wire, which the decoder then has to pull apart again, costing luma detail and adding colour smearing and rainbow fringing on fine patterns. 'RF' models an external modulator - the console itself has none, only a DC jack to power one - narrowing luma further and adding the beat pattern the sound carrier makes against the colour subcarrier, which is strongest on saturated colour. Works at any internal resolution: the extra samples are resolved down before the signal is generated, so higher settings act as supersampling into the cable rather than a wider signal, and the output still carries the sub-pixel detail the decoder produces. Supported by the Vulkan and OpenGL renderers, and ignored by the Software renderer. On OpenGL the filter that removes 'hanging dots' - the fine dotted pattern along horizontal colour edges - needs GL 4.3 or GLES 3.1; on an older driver the simulation still runs, but 'Composite' and 'RF' will show those dots. Applies immediately; no restart needed."
-msgstr "Simula el cable entre la consola y el televisor, incluida la codificación del color y el decodificador del televisor. 'Sin simulación' desactiva por completo la cadena y envía el framebuffer directamente a la pantalla (por defecto). 'RGB (SCART)' es la salida más nítida que podía producir la PSX: el multi-out transporta RGB analógico, así que no se modula nada y no puede aparecer ninguno de los defectos de codificación que se describen a continuación; aun así, sigue siendo un cable analógico, por lo que su ancho de banda está limitado por el amplificador de vídeo de la consola y la etapa de entrada del televisor, y no es infinitamente nítido. 'S-Video' limita mucho el ancho de banda del color, pero mantiene la luminancia y el color en cables separados, así que los detalles finos se ven limpios. 'Compuesto' los suma en un único cable que el decodificador tiene que volver a separar, lo que cuesta detalle de luminancia y añade manchas de color y franjas de arcoíris en los patrones finos. 'RF' simula un modulador externo (la consola no lleva ninguno, solo una toma de CC para alimentarlo), lo que reduce aún más la luminancia y añade el patrón de batido que produce la portadora de sonido contra la subportadora de color, más intenso en los colores saturados. Funciona con cualquier resolución interna: las muestras adicionales se reducen antes de generar la señal, por lo que los ajustes más altos actúan como supermuestreo hacia el cable en lugar de como una señal más ancha, y la salida conserva el detalle de subpíxel que produce el decodificador. Compatible con los renderizadores Vulkan y OpenGL; el renderizador por software lo ignora. En OpenGL, el filtro que elimina los «hanging dots» (el patrón fino de puntos a lo largo de los bordes de color horizontales) necesita GL 4.3 o GLES 3.1; con un controlador más antiguo la simulación sigue funcionando, pero 'Compuesto' y 'RF' mostrarán esos puntos. Se aplica al instante; no es necesario reiniciar."
+msgstr "Simula el cable entre la consola y el televisor, incluida la codificación del color y el decodificador del televisor. 'Sin Simulación' desactiva por completo la cadena y envía el framebuffer directamente a la pantalla (por defecto). 'RGB (SCART)' es la salida más nítida que podía producir la PSX: el multi-out transporta RGB analógico, así que no se modula nada y no puede aparecer ninguno de los defectos de codificación que se describen a continuación; aun así, sigue siendo un cable analógico, por lo que su ancho de banda está limitado por el amplificador de vídeo de la consola y la etapa de entrada del televisor, y no es infinitamente nítido. 'S-Video' limita mucho el ancho de banda del color, pero mantiene la luminancia y el color en cables separados, así que los detalles finos se ven limpios. 'Compuesto' los suma en un único cable que el decodificador tiene que volver a separar, lo que cuesta detalle de luminancia y añade manchas de color y franjas de arcoíris en los patrones finos. 'RF' simula un modulador externo (la consola no lleva ninguno, solo una toma de CC para alimentarlo), lo que reduce aún más la luminancia y añade el patrón de batido que produce la portadora de sonido contra la subportadora de color, más intenso en los colores saturados. Funciona con cualquier resolución interna: las muestras adicionales se reducen antes de generar la señal, por lo que los ajustes más altos actúan como supermuestreo hacia el cable en lugar de como una señal más ancha, y la salida conserva el detalle de subpíxel que produce el decodificador. Compatible con los renderizadores Vulkan y OpenGL; el renderizador por software lo ignora. En OpenGL, el filtro que elimina los 'hanging dots' (el patrón fino de puntos a lo largo de los bordes de color horizontales) necesita GL 4.3 o GLES 3.1; con un controlador más antiguo la simulación sigue funcionando, pero 'Compuesto' y 'RF' mostrarán esos puntos. Se aplica al instante; no es necesario reiniciar."
 
 msgctxt "#30216"
 msgid "No Simulation"
-msgstr "Sin simulación"
+msgstr "Sin Simulación"
 
 msgctxt "#30217"
 msgid "RGB (SCART)"
@@ -843,15 +843,15 @@ msgstr "RF"
 
 msgctxt "#30221"
 msgid "Reference Display Gamma"
-msgstr "Gamma de la pantalla de referencia"
+msgstr "Gamma de la Pantalla de Referencia"
 
 msgctxt "#30222"
 msgid "Selects the display gamma the console's output is assumed to be viewed through. Used in two places: to linearise the picture before re-encoding it for HDR, and to decide what 'average' means when supersampled or multisampled samples are combined - those estimate how much light a pixel emits, so they are averaged as light rather than as stored values. This decides whether HDR lands at the same brightness the standard path did on your screen - it does not change accuracy, only the match between the two. 'BT.1886 (Gamma 2.4)' is the default and matches the frontend's own SDR-to-HDR conversion and a TV-like reference. 'Gamma 2.2' suits a PC monitor tracking sRGB's nominal gamma. 'sRGB (Piecewise)' matches how Windows composites standard content onto an HDR desktop and lifts shadow detail. If HDR looks dimmer or more contrasty than 24-bit on the same display, try 'Gamma 2.2' or 'sRGB (Piecewise)'. Has no effect on the Software renderer."
-msgstr "Selecciona la gamma de pantalla con la que se supone que se ve la salida de la consola. Se usa en dos sitios: para linealizar la imagen antes de volver a codificarla para HDR y para decidir qué significa 'promedio' al combinar muestras de supermuestreo o multimuestreo; estas estiman cuánta luz emite un píxel, por lo que se promedian como luz y no como valores almacenados. Esto determina si el HDR tiene el mismo brillo que tenía la ruta estándar en la pantalla: no cambia la precisión, solo la coincidencia entre ambas. 'BT.1886 (gamma 2.4)' es la opción por defecto y coincide con la conversión de SDR a HDR del propio front-end y con una referencia de tipo televisor. 'Gamma 2.2' es adecuada para un monitor de PC que sigue la gamma nominal de sRGB. 'sRGB (por tramos)' coincide con la forma en que Windows compone el contenido estándar en un escritorio HDR y realza el detalle en las sombras. Si el HDR se ve más oscuro o con más contraste que el modo de 24 bits en la misma pantalla, se recomienda probar 'Gamma 2.2' o 'sRGB (por tramos)'. No tiene efecto con el renderizador por software."
+msgstr "Selecciona la gamma de pantalla con la que se supone que se ve la salida de la consola. Se usa en dos sitios: para linealizar la imagen antes de volver a codificarla para HDR y para decidir qué significa 'promedio' al combinar muestras de supermuestreo o multimuestreo; estas estiman cuánta luz emite un píxel, por lo que se promedian como luz y no como valores almacenados. Esto determina si el HDR tiene el mismo brillo que tenía la ruta estándar en la pantalla: no cambia la precisión, solo la coincidencia entre ambas. 'BT.1886 (Gamma 2.4)' es la opción por defecto y coincide con la conversión de SDR a HDR del propio front-end y con una referencia de tipo televisor. 'Gamma 2.2' es adecuada para un monitor de PC que sigue la gamma nominal de sRGB. 'sRGB (Por tramos)' coincide con la forma en que Windows compone el contenido estándar en un escritorio HDR y realza el detalle en las sombras. Si el HDR se ve más oscuro o con más contraste que el modo de 24 bits en la misma pantalla, se recomienda probar 'Gamma 2.2' o 'sRGB (Por tramos)'. No tiene efecto con el renderizador por software."
 
 msgctxt "#30223"
 msgid "BT.1886 (Gamma 2.4)"
-msgstr "BT.1886 (gamma 2.4)"
+msgstr "BT.1886 (Gamma 2.4)"
 
 msgctxt "#30224"
 msgid "Gamma 2.2"
@@ -859,31 +859,31 @@ msgstr "Gamma 2.2"
 
 msgctxt "#30225"
 msgid "sRGB (Piecewise)"
-msgstr "sRGB (por tramos)"
+msgstr "sRGB (Por tramos)"
 
 msgctxt "#30226"
 msgid "HDR Additive Overbright"
-msgstr "Sobrebrillo aditivo HDR"
+msgstr "Sobrebrillo Aditivo HDR"
 
 msgctxt "#30227"
 msgid "Controls whether additive and subtractive blend sources may exceed reference white on the hardware-renderer HDR path, when 'Color Format' is set to '30-bit Color (HDR)'. On the OpenGL renderer this affects additive sources only. 'Off' clamps each source to reference white before blending (matching real hardware), so highlights only rise above white where translucent layers stack - accurate and controlled. 'On' lets bright modulated sources push additive/subtractive effects roughly twice as hard for punchier single-layer glow (lasers, lightning, flames), at the cost of accuracy. Opaque surfaces are clamped either way. No effect on the Software renderer or in 24-bit mode."
-msgstr "Controla si las fuentes de mezcla aditiva y sustractiva pueden superar el blanco de referencia en la ruta HDR de los renderizadores por hardware cuando 'Formato de color' está configurado como 'Color de 30 bits (HDR)'. En el renderizador OpenGL solo afecta a las fuentes aditivas. 'Desactivado' limita cada fuente al blanco de referencia antes de mezclar (como el hardware real), por lo que las altas luces solo superan el blanco donde se apilan capas translúcidas: preciso y controlado. 'Activado' permite que las fuentes moduladas brillantes intensifiquen los efectos aditivos/sustractivos aproximadamente el doble, para un resplandor más intenso en una sola capa (láseres, rayos, llamas), a costa de la precisión. Las superficies opacas se limitan en ambos casos. No tiene efecto con el renderizador por software ni en el modo de 24 bits."
+msgstr "Controla si las fuentes de mezcla aditiva y sustractiva pueden superar el blanco de referencia en la ruta HDR de los renderizadores por hardware cuando 'Formato de Color' está configurado como 'Color de 30 Bits (HDR)'. En el renderizador OpenGL solo afecta a las fuentes aditivas. 'Apagado' limita cada fuente al blanco de referencia antes de mezclar (como el hardware real), por lo que las altas luces solo superan el blanco donde se apilan capas translúcidas: preciso y controlado. 'Encendido' permite que las fuentes moduladas brillantes intensifiquen los efectos aditivos/sustractivos aproximadamente el doble, para un resplandor más intenso en una sola capa (láseres, rayos, llamas), a costa de la precisión. Las superficies opacas se limitan en ambos casos. No tiene efecto con el renderizador por software ni en el modo de 24 bits."
 
 msgctxt "#30228"
 msgid "Off (Reference White Sources)"
-msgstr "Desactivado (fuentes limitadas al blanco de referencia)"
+msgstr "Apagado (Fuentes Limitadas al Blanco de Referencia)"
 
 msgctxt "#30229"
 msgid "On (Boosted Sources)"
-msgstr "Activado (fuentes amplificadas)"
+msgstr "Encendido (Fuentes Amplificadas)"
 
 msgctxt "#30230"
 msgid "HDR True Multi-Pass Blending"
-msgstr "Mezcla multipasada real HDR"
+msgstr "Mezcla Multipasada Real HDR"
 
 msgctxt "#30231"
 msgid "Selects how subtractive semi-transparency is blended on the Vulkan HDR path, when 'Color Format' is set to '30-bit Color (HDR)'. Both settings floor the result at zero exactly as real hardware does. 'Off' uses fixed-function blending followed by a single cheap floor pass per batch - hardware-accurate at almost no cost. 'On' instead routes every subtractive primitive through the same per-primitive programmable blend path used for mask-tested draws; this additionally lets 'HDR Additive Overbright' boost subtractive sources (deeper single-layer cuts), at a per-primitive synchronisation cost that can add up in subtractive-heavy scenes such as drop shadows and screen fades. No effect on the OpenGL/Software renderers or in 24-bit mode."
-msgstr "Selecciona cómo se mezcla la semitransparencia sustractiva en la ruta HDR de Vulkan cuando 'Formato de Color' está configurado como 'Color de 30 bits (HDR)'. Ambos ajustes limitan el resultado a cero exactamente como el hardware real. 'Desactivado' usa mezcla de función fija seguida de una única pasada de limitación por lote, con poco coste: fiel al hardware y casi sin impacto. 'Activado' envía cada primitivo sustractivo por la misma ruta de mezcla programable por primitivo que se usa en los dibujos con prueba de máscara; esto además permite que 'Sobrebrillo aditivo HDR' intensifique las fuentes sustractivas (cortes más profundos en una sola capa), con un coste de sincronización por primitivo que puede acumularse en escenas con mucha mezcla sustractiva, como sombras proyectadas y fundidos de pantalla. No tiene efecto con los renderizadores OpenGL/software ni en el modo de 24 bits."
+msgstr "Selecciona cómo se mezcla la semitransparencia sustractiva en la ruta HDR de Vulkan cuando 'Formato de Color' está configurado como 'Color de 30 Bits (HDR)'. Ambos ajustes limitan el resultado a cero exactamente como el hardware real. 'Apagado' usa mezcla de función fija seguida de una única pasada de limitación por lote, con poco coste: fiel al hardware y casi sin impacto. 'Encendido' envía cada primitivo sustractivo por la misma ruta de mezcla programable por primitivo que se usa en los dibujos con prueba de máscara; esto además permite que 'Sobrebrillo Aditivo HDR' intensifique las fuentes sustractivas (cortes más profundos en una sola capa), con un coste de sincronización por primitivo que puede acumularse en escenas con mucha mezcla sustractiva, como sombras proyectadas y fundidos de pantalla. No tiene efecto con los renderizadores OpenGL/software ni en el modo de 24 bits."
 
 msgctxt "#30232"
 msgid "Higher color depth can reduce color banding effects without the use of dithering. 16 bpp emulates original hardware but may have visible banding if dithering is not enabled. 'Dithering Pattern' is recommended to be disabled when this option is set to 32 bpp."
@@ -891,7 +891,7 @@ msgstr "Una mayor profundidad puede reducir el efecto de bandas de color sin ten
 
 msgctxt "#30233"
 msgid "16 bpp (Native)"
-msgstr "16 bpp (nativa)"
+msgstr "16 bpp (Nativa)"
 
 msgctxt "#30234"
 msgid "32 bpp"
@@ -899,15 +899,15 @@ msgstr "32 bpp"
 
 msgctxt "#30235"
 msgid "'1x (Native)' emulates native low resolution dithering used by original hardware to smooth out color banding artifacts visible at native color depth. 'Internal Resolution' scales dithering granularity to the configured internal resolution for cleaner results. Recommended to be disabled when running at 32 bpp color depth. Note: On Vulkan, enabling this will force downsampling to native color depth, while disabling will automatically enable output at higher color depth."
-msgstr "'1x (nativa)' simula el tramado nativo a baja resolución que utilizaba el hardware original para suavizar los defectos de bandas de color visibles en la profundidad de colores nativa. 'Resolución Interna' cambia la escala del tramado a la resolución interna configurada para producir un resultado más limpio. Se recomienda desactivar esta opción al utilizar una profundidad de colores de 32 bpp. Nota: En Vulkan, activar esta opción forzará la reducción a la profundidad de color nativa, mientras que desactivarla activará automáticamente una salida con mayor profundidad de color."
+msgstr "'1x (Nativa)' simula el tramado nativo a baja resolución que utilizaba el hardware original para suavizar los defectos de bandas de color visibles en la profundidad de colores nativa. 'Resolución Interna' cambia la escala del tramado a la resolución interna configurada para producir un resultado más limpio. Se recomienda desactivar esta opción al utilizar una profundidad de colores de 32 bpp. Nota: En Vulkan, activar esta opción forzará la reducción a la profundidad de color nativa, mientras que desactivarla activará automáticamente una salida con mayor profundidad de color."
 
 msgctxt "#30236"
 msgid "Internal Resolution"
-msgstr "Resolución interna"
+msgstr "Resolución Interna"
 
 msgctxt "#30237"
 msgid "'Nearest' emulates original hardware. 'Bilinear' and '3-Point' are smoothing filters, which reduce pixelation via blurring. 'SABR', 'xBR', and 'JINC2' are upscaling filters that may improve texture fidelity/sharpness at the expense of increased performance requirements. Only supported by the hardware renderers."
-msgstr "'Más Cercano' simula el hardware original. 'Bilineal' y '3-Puntos' son filtros de suavizado que reducen la pixelación difuminando la imagen. 'SABR', 'xBR' y 'JINC2' son filtros de escalado que podrían mejorar la fidelidad/definición de las texturas a costa de aumentar los requisitos de rendimiento. Solo funciona con los renderizadores por hardware."
+msgstr "'Más cercano' simula el hardware original. 'Bilineal' y 'De tres puntos' son filtros de suavizado que reducen la pixelación difuminando la imagen. 'SABR', 'xBR' y 'JINC2' son filtros de escalado que podrían mejorar la fidelidad/definición de las texturas a costa de aumentar los requisitos de rendimiento. Solo funciona con los renderizadores por hardware."
 
 msgctxt "#30238"
 msgid "Nearest"
@@ -939,23 +939,23 @@ msgstr "El cambio automático permite que el núcleo cambie entre las señales p
 
 msgctxt "#30245"
 msgid "Automatic Toggling"
-msgstr "Cambiar automáticamente"
+msgstr "Cambiar Automáticamente"
 
 msgctxt "#30246"
 msgid "Force Progressive Rate"
-msgstr "Forzar imagen progresiva"
+msgstr "Forzar Imagen Progresiva"
 
 msgctxt "#30247"
 msgid "Force Interlaced Rate"
-msgstr "Forzar barrido entrelazado"
+msgstr "Forzar Barrido Entrelazado"
 
 msgctxt "#30248"
 msgid "'Weave' shows both fields on the same frame for full high resolution still image, 'Bob' sacrificies resolution clarity for motion clarity. 'Bob (Offset)' is Bob with the current field doubled into the full surface height with a one-line offset between fields, preserving the libretro output resolution while keeping Bob-style smooth motion. 'FastMAD (Motion Adaptive)' weaves still pixels and vertically-interpolates moving pixels per-pixel, full output height with neither weave's comb on motion nor bob's halved resolution. 'Off' makes the software renderer match the hardware (Vulkan/OpenGL) renderer behaviour by rasterising to all VRAM lines every frame and deferring scanout to the end of the frame, eliminating comb-on-motion in interlaced games. Note: programs that DMA to VRAM during scanout (some demos using >512-line PAL framebuffer-wrap tricks), or that update moving sprites via CPU-to-VRAM image transfers tied to the displayed field (e.g. Pro Pinball), may show stale rows or sprite ghosting under 'Off'; use 'Weave', 'Bob', 'Bob (Offset)', or 'FastMAD' for those."
-msgstr "«Weave» muestra ambos campos en el mismo fotograma para producir imágenes fijas a la resolución máxima, «Bob» sacrifica claridad en la resolución para ganarla en los movimientos. «Bob (compensado)» aplica el desentrelazado Bob duplicando el campo actual a toda la superficie con una compensación de una línea entre campos, lo que preservará la resolución de salida de libretro y conservará el suavizado de movimientos del desentrelazado Bob. «FastMAD (adaptativo a movimientos)» entrelaza los píxeles fijos e interpola los píxeles en movimiento en el eje vertical, ofreciendo una altura de imagen de salida completa sin el efecto peine de Weave ni la pérdida de resolución de Bob. Al desactivar esta opción, el renderizador por software respetará el mismo comportamiento del renderizador por hardware (Vulkan/OpenGL) rasterizando todas las líneas de la VRAM en cada fotograma y aplazando el «scan-out» a que acabe el fotograma, lo que eliminará el efecto de peine en juegos entrelazados. NOTA: aquellos programas que hagan DMA a la VRAM durante el «scan-out» (como ciertas demos que utilizan trucos de ajuste del búfer de fotogramas PAL de más de 512 líneas) o que actualicen sprites en movimiento mediante transferencias de imágenes de la CPU a la VRAM vinculadas al campo mostrado (p. ej.: Pro Pinball) podrían mostrar líneas desactualizadas o sprites fantasma con la opción desactivada; en estos casos, se recomienda utilizar «Weave», «Bob», «Bob (compensado)» o «FastMAD (adaptativo a movimientos)»."
+msgstr "'Weave' muestra ambos campos en el mismo fotograma para producir imágenes fijas a la resolución máxima, 'Bob' sacrifica claridad en la resolución para ganarla en los movimientos. 'Bob (Compensado)' aplica el desentrelazado Bob duplicando el campo actual a toda la superficie con una compensación de una línea entre campos, lo que preservará la resolución de salida de libretro y conservará el suavizado de movimientos del desentrelazado Bob. 'FastMAD (Adaptativo a Movimientos)' entrelaza los píxeles fijos e interpola los píxeles en movimiento en el eje vertical, ofreciendo una altura de imagen de salida completa sin el efecto peine de Weave ni la pérdida de resolución de Bob. Al desactivar esta opción, el renderizador por software respetará el mismo comportamiento del renderizador por hardware (Vulkan/OpenGL) rasterizando todas las líneas de la VRAM en cada fotograma y aplazando el 'scan-out' a que acabe el fotograma, lo que eliminará el efecto de peine en juegos entrelazados. NOTA: aquellos programas que hagan DMA a la VRAM durante el 'scan-out' (como ciertas demos que utilizan trucos de ajuste del búfer de fotogramas PAL de más de 512 líneas) o que actualicen sprites en movimiento mediante transferencias de imágenes de la CPU a la VRAM vinculadas al campo mostrado (p. ej.: Pro Pinball) podrían mostrar líneas desactualizadas o sprites fantasma con la opción desactivada; en estos casos, se recomienda utilizar 'Weave', 'Bob', 'Bob (Compensado)' o 'FastMAD (Adaptativo a Movimientos)'."
 
 msgctxt "#30249"
 msgid "Weave"
-msgstr "«Weave»"
+msgstr "Weave"
 
 msgctxt "#30250"
 msgid "Bob"
@@ -963,11 +963,11 @@ msgstr "Bob"
 
 msgctxt "#30251"
 msgid "Bob (Offset)"
-msgstr "Bob (compensado)"
+msgstr "Bob (Compensado)"
 
 msgctxt "#30252"
 msgid "FastMAD (Motion Adaptive)"
-msgstr "FastMAD (adaptativo a movimientos)"
+msgstr "FastMAD (Adaptativo a Movimientos)"
 
 msgctxt "#30253"
 msgid "Repeat the previous frame if the core has nothing new to display."
@@ -979,7 +979,7 @@ msgstr "Debido a la diferencia entre estándares, los juegos PAL suelen parecer 
 
 msgctxt "#30255"
 msgid "This setting is ignored when the Widescreen Mode Hack or Display Full VRAM options are enabled."
-msgstr "Este ajuste será ignorado si se activan las opciones «Hack del modo panorámico» o «Mostrar VRAM completa (depuración)»."
+msgstr "Este ajuste será ignorado si se activan las opciones Hack del Modo Panorámico o Mostrar VRAM Completa (Depuración)."
 
 msgctxt "#30256"
 msgid "Corrected"
@@ -1531,11 +1531,11 @@ msgstr "+40"
 
 msgctxt "#30393"
 msgid "First displayed scan line when running NTSC content. Values greater than zero will reduce the height of output images by cropping pixels from the topmost edge. May be used to counteract letterboxing."
-msgstr "La primera línea de barrido que se mostrará al ejecutar contenidos NTSC. Un valor superior a cero reducirá la altura de las imágenes generadas recortando los píxeles de la parte superior. Puede servir para evitar el efecto «letterboxing»."
+msgstr "La primera línea de barrido que se mostrará al ejecutar contenidos NTSC. Un valor superior a cero reducirá la altura de las imágenes generadas recortando los píxeles de la parte superior. Puede servir para evitar el efecto letterboxing."
 
 msgctxt "#30394"
 msgid "0 (Default)"
-msgstr "0 (por defecto)"
+msgstr "0 (Por defecto)"
 
 msgctxt "#30395"
 msgid "1"
@@ -1699,11 +1699,11 @@ msgstr "40"
 
 msgctxt "#30435"
 msgid "Last displayed scan line when running NTSC content. Values less than 239 will reduce the height of output images by cropping pixels from the bottommost edge. May be used to counteract letterboxing."
-msgstr "La última línea de barrido que se mostrará al ejecutar contenidos NTSC. Un valor inferior a 239 reducirá la altura de las imágenes generadas recortando los píxeles de la parte inferior. Puede servir para evitar el efecto «letterboxing»."
+msgstr "La última línea de barrido que se mostrará al ejecutar contenidos NTSC. Un valor inferior a 239 reducirá la altura de las imágenes generadas recortando los píxeles de la parte inferior. Puede servir para evitar el efecto letterboxing."
 
 msgctxt "#30436"
 msgid "239 (Default)"
-msgstr "239 (por defecto)"
+msgstr "239 (Por defecto)"
 
 msgctxt "#30437"
 msgid "210"
@@ -1823,15 +1823,15 @@ msgstr "238"
 
 msgctxt "#30466"
 msgid "First displayed scan line when running PAL content. Values greater than zero will reduce the height of output images by cropping pixels from the topmost edge. May be used to counteract letterboxing."
-msgstr "La primera línea de barrido que se mostrará al ejecutar contenidos PAL. Un valor superior a cero reducirá la altura de las imágenes generadas recortando los píxeles de la parte superior. Puede servir para evitar el efecto «letterboxing»."
+msgstr "La primera línea de barrido que se mostrará al ejecutar contenidos PAL. Un valor superior a cero reducirá la altura de las imágenes generadas recortando los píxeles de la parte superior. Puede servir para evitar el efecto letterboxing."
 
 msgctxt "#30467"
 msgid "Last displayed scan line when running PAL content. Values below 287 will reduce the height of output images by cropping pixels from the bottommost edge. May be used to counteract letterboxing."
-msgstr "La última línea de barrido que se mostrará al ejecutar contenidos PAL. Un valor inferior a 287 reducirá la altura de las imágenes generadas recortando los píxeles de la parte inferior. Puede servir para evitar el efecto «letterboxing»."
+msgstr "La última línea de barrido que se mostrará al ejecutar contenidos PAL. Un valor inferior a 287 reducirá la altura de las imágenes generadas recortando los píxeles de la parte inferior. Puede servir para evitar el efecto letterboxing."
 
 msgctxt "#30468"
 msgid "287 (Default)"
-msgstr "287 (por defecto)"
+msgstr "287 (Por defecto)"
 
 msgctxt "#30469"
 msgid "239"
@@ -2027,23 +2027,23 @@ msgstr "286"
 
 msgctxt "#30517"
 msgid "PGXP (Precision Geometry Transform Pipeline)"
-msgstr "PGXP (Proceso de transformación precisa de geometría)"
+msgstr "PGXP (Proceso de Transformación Precisa de Geometría)"
 
 msgctxt "#30518"
 msgid "These options control enhancements which can improve graphics compared to the original console. PGXP can get rid of warping textures and Z-fighting issues."
-msgstr "Estas opciones permiten mejorar los gráficos por encima de lo que puede mostrar la consola real, eliminando las distorsiones de texturas y el «Z-fighting» (distorsión entre polígonos)."
+msgstr "Estas opciones permiten mejorar los gráficos por encima de lo que puede mostrar la consola real, eliminando las distorsiones de texturas y el Z-fighting (distorsión entre polígonos)."
 
 msgctxt "#30519"
 msgid "Render 3D objects with subpixel precision, minimizing distortion and jitter of 3D objects seen on original hardware due to the usage of fixed point vertex coordinates. 'Memory Only' mode has minimal compatibility issues and is recommended for general use. 'Memory + CPU (Buggy)' mode can reduce jitter even further but has high performance requirements and may cause various geometry errors."
-msgstr "Renderiza los objetos 3D con precisión subpíxel, minimizando la distorsión y los temblores que mostraban los objetos 3D en el hardware original debido al uso de coordenadas de vértices de coma fija. «Solo en memoria» apenas da problemas de compatibilidad y se recomienda para uso general. «Memoria + CPU (inestable)» puede reducir aún más los temblores, pero tiene unos requisitos de rendimiento elevados y puede provocar fallos en la geometría."
+msgstr "Renderiza los objetos 3D con precisión subpíxel, minimizando la distorsión y los temblores que mostraban los objetos 3D en el hardware original debido al uso de coordenadas de vértices de coma fija. 'Solo en Memoria' apenas da problemas de compatibilidad y se recomienda para uso general. 'Memoria + CPU (Inestable)' puede reducir aún más los temblores, pero tiene unos requisitos de rendimiento elevados y puede provocar fallos en la geometría."
 
 msgctxt "#30520"
 msgid "Memory Only"
-msgstr "Solo en memoria"
+msgstr "Solo en Memoria"
 
 msgctxt "#30521"
 msgid "Memory + CPU (Buggy)"
-msgstr "Memoria + CPU (inestable)"
+msgstr "Memoria + CPU (Inestable)"
 
 msgctxt "#30522"
 msgid "Hide more glaring errors in PGXP operations: the value specifies the tolerance in which PGXP values will be kept in case of geometries without proper depth information."
@@ -2059,15 +2059,15 @@ msgstr "Utiliza la implementación de NCLIP del PGXP. Mejora el aspecto visual t
 
 msgctxt "#30525"
 msgid "Cache PGXP-enhanced vertex positions for re-use across polygon draws. Can potentially improve object alignment and reduce visible seams when rendering textures, but false positives when querying the cache may produce graphical glitches. It is currently recommended to leave this option disabled. This option is applied only when PGXP Operation Mode is enabled. Only supported by the hardware renderers."
-msgstr "Almacena en caché las posiciones de vértices mejoradas por el PGXP para reutilizarlas al dibujar polígonos. Puede mejorar la alineación de los objetos y reducir las costuras visibles al renderizar texturas, pero los falsos positivos al consultar la caché pueden producir defectos visuales. Actualmente se recomienda desactivar esta opción. Solo se aplicará cuando se active el modo de operación del PGXP. Solo funciona con los renderizadores por hardware."
+msgstr "Almacena en caché las posiciones de vértices mejoradas por el PGXP para reutilizarlas al dibujar polígonos. Puede mejorar la alineación de los objetos y reducir las costuras visibles al renderizar texturas, pero los falsos positivos al consultar la caché pueden producir defectos visuales. Actualmente se recomienda desactivar esta opción. Solo se aplicará cuando se active el Modo de Funcionamiento PGXP. Solo funciona con los renderizadores por hardware."
 
 msgctxt "#30526"
 msgid "Replace native PSX affine texture mapping with perspective correct texture mapping. Eliminates position-dependent distortion and warping of textures, resulting in properly aligned textures. This option is applied only when PGXP Operation Mode is enabled. Supported by the hardware renderers and the software renderer."
-msgstr "Sustituye el mapeado de texturas afín nativo de PSX con un mapeado de texturas fiel a la perspectiva. Elimina las distorsiones posicionales y la deformación de texturas, produciendo texturas correctamente alineadas. Solo se aplicará cuando se active el modo de operación del PGXP. Compatible con los renderizadores por hardware y software."
+msgstr "Sustituye el mapeado de texturas afín nativo de PSX con un mapeado de texturas fiel a la perspectiva. Elimina las distorsiones posicionales y la deformación de texturas, produciendo texturas correctamente alineadas. Solo se aplicará cuando se active el Modo de Funcionamiento PGXP. Compatible con los renderizadores por hardware y software."
 
 msgctxt "#30527"
 msgid "On-Screen Display"
-msgstr "Presentación en pantalla"
+msgstr "Presentación en Pantalla"
 
 msgctxt "#30528"
 msgid "Change notifications being shown on-screen."
@@ -2155,27 +2155,27 @@ msgstr "El tiempo que se deben mantener pulsados los botones de la combinación 
 
 msgctxt "#30549"
 msgid "0 Second Delay"
-msgstr "Espera de 0 segundos"
+msgstr "Espera de 0 Segundos"
 
 msgctxt "#30550"
 msgid "1 Second Delay"
-msgstr "Espera de 1 segundo"
+msgstr "Espera de 1 Segundo"
 
 msgctxt "#30551"
 msgid "2 Second Delay"
-msgstr "Espera de 2 segundos"
+msgstr "Espera de 2 Segundos"
 
 msgctxt "#30552"
 msgid "3 Second Delay"
-msgstr "Espera de 3 segundos"
+msgstr "Espera de 3 Segundos"
 
 msgctxt "#30553"
 msgid "4 Second Delay"
-msgstr "Espera de 4 segundos"
+msgstr "Espera de 4 Segundos"
 
 msgctxt "#30554"
 msgid "5 Second Delay"
-msgstr "Espera de 5 segundos"
+msgstr "Espera de 5 Segundos"
 
 msgctxt "#30555"
 msgid "Enable multitap functionality on port 1."
@@ -2187,11 +2187,11 @@ msgstr "Activa el sistema de Multitap en el puerto 2."
 
 msgctxt "#30557"
 msgid "Use mouse-controlled 'Light Gun' or 'Touchscreen' input when device type is set to 'Guncon/G-Con 45' or 'Justifier'."
-msgstr "Utiliza una entrada de ratón o de pantalla táctil cuando el tipo de dispositivo esté configurado como «Guncon/G-Con 45» o «Justifier»."
+msgstr "Utiliza una entrada de ratón o de pantalla táctil cuando el tipo de dispositivo esté configurado como 'Guncon/G-Con 45' o 'Justifier'."
 
 msgctxt "#30558"
 msgid "Light Gun"
-msgstr "Pistola de luz"
+msgstr "Pistola de Luz"
 
 msgctxt "#30559"
 msgid "Touchscreen"
@@ -2199,7 +2199,7 @@ msgstr "Pantalla táctil"
 
 msgctxt "#30560"
 msgid "Draw a cursor on screen while using the 'Guncon/G-Con 45' and 'Justifier' input device types."
-msgstr "Muestra un cursor en pantalla al utilizar los tipos de dispositivo de entrada «Guncon/G-Con 45» o «Justifier»."
+msgstr "Muestra un cursor en pantalla al utilizar los tipos de dispositivo de entrada 'Guncon/G-Con 45' o 'Justifier'."
 
 msgctxt "#30561"
 msgid "disabled"
@@ -2263,11 +2263,11 @@ msgstr "El color del punto de mira de la pistola de luz conectada en el puerto 2
 
 msgctxt "#30576"
 msgid "Responsiveness of the 'Mouse' input device type."
-msgstr "La respuesta del dispositivo de entrada «Mouse (ratón)»."
+msgstr "La respuesta del dispositivo de entrada 'Mouse (ratón)'."
 
 msgctxt "#30577"
 msgid "Left analog stick response type when simulating the 'twist' action of emulated 'neGcon' input devices. Analog stick displacement may be mapped to neGcon rotation angle either linearly, quadratically or cubically. 'Quadratic' allows for greater precision than 'Linear' when making small movements. 'Cubic' further increases small movement precision, but 'exaggerates' larger movements. Note: 'Linear' is only recommended when using racing wheel peripherals. Conventional controllers implement analog input in a manner fundamentally different from the neGcon 'twist' mechanism, such that linear mapping over-amplifies small movements, impairing fine control. In most cases, 'Quadratic' provides the closest approximation of real hardware."
-msgstr "La respuesta del stick analógico izquierdo al simular la acción de torcer un dispositivo de entrada neGcon emulado. El desplazamiento del stick analógico puede ser asignado a la rotación del neGcon de forma lineal, cuadrática o cúbica. «Cuadrática» da una mayor precisión que «Lineal» en movimientos más sutiles. «Cúbica» aumenta más la precisión de los movimientos más sutiles, pero exagera los más largos. Nota: solo se recomienda usar «Lineal» con periféricos tipo volante de carreras. Los mandos convencionales gestionan la entrada analógica de una forma muy distinta al mecanismo de rotación del neGcon de tal forma que la asignación lineal sobreamplifica los movimientos sutiles, lo que afecta al control preciso. En la mayoría de casos, la opción «Cuadrática» produce la mejor aproximación posible al hardware real."
+msgstr "La respuesta del stick analógico izquierdo al simular la acción de torcer un dispositivo de entrada neGcon emulado. El desplazamiento del stick analógico puede ser asignado a la rotación del neGcon de forma lineal, cuadrática o cúbica. 'Cuadrática' da una mayor precisión que 'Lineal' en movimientos más sutiles. 'Cúbica' aumenta más la precisión de los movimientos más sutiles, pero exagera los más largos. Nota: solo se recomienda usar 'Lineal' con periféricos tipo volante de carreras. Los mandos convencionales gestionan la entrada analógica de una forma muy distinta al mecanismo de rotación del neGcon de tal forma que la asignación lineal sobreamplifica los movimientos sutiles, lo que afecta al control preciso. En la mayoría de casos, la opción 'Cuadrática' produce la mejor aproximación posible al hardware real."
 
 msgctxt "#30578"
 msgid "Linear"
@@ -2283,7 +2283,7 @@ msgstr "Cúbica"
 
 msgctxt "#30581"
 msgid "Left analog stick deadzone when simulating the 'twist' action of emulated 'neGcon' input devices. Used to eliminate controller drift. Note: Most neGcon-compatible titles provide in-game options for setting a 'twist' deadzone value. To avoid loss of precision, the in-game deadzone should *always* be set to zero. Any required adjustments should *only* be applied via this core option. This is particularly important when 'neGcon Twist Response' is set to 'Quadratic' or 'Cubic'."
-msgstr "La zona muerta del stick analógico izquierdo al simular la acción de torcer un dispositivo de entrada neGcon emulado. Sirve para evitar que el mando registre movimientos no realizados. Nota: la mayoría de juegos compatibles con neGcon incluyen opciones dentro del juego para ajustar un valor de zona muerta al torcerlo. Este valor debe configurarse como cero o neutral en todo momento para que no haya una pérdida de precisión. Cualquier ajuste que sea necesario solo debe aplicarse mediante esta opción del núcleo, sobre todo si «Respuesta de giro neGcon» está configurada como «Cuadrática» o «Cúbica»."
+msgstr "La zona muerta del stick analógico izquierdo al simular la acción de torcer un dispositivo de entrada neGcon emulado. Sirve para evitar que el mando registre movimientos no realizados. Nota: la mayoría de juegos compatibles con neGcon incluyen opciones dentro del juego para ajustar un valor de zona muerta al torcerlo. Este valor debe configurarse como cero o neutral en todo momento para que no haya una pérdida de precisión. Cualquier ajuste que sea necesario solo debe aplicarse mediante esta opción del núcleo, sobre todo si 'Respuesta de giro neGcon' está configurada como 'Cuadrática' o 'Cúbica'."
 
 msgctxt "#30582"
 msgid "Memory Card"
@@ -2295,7 +2295,7 @@ msgstr "Cambia las opciones de las Memory Card virtuales."
 
 msgctxt "#30584"
 msgid "Save data format used for the left memory card slot. 'Mednafen' may be used for compatibility with the stand-alone version of Mednafen. When used with Beetle PSX, Libretro (.srm) and Mednafen (.mcr) saves have internally identical formats and can be converted between one another via renaming. Restart required."
-msgstr "Selecciona el formato de datos guardados que se utilizará en la Memory Card izquierda. «Mednafen» puede mejorar la compatibilidad con la versión independiente de Mednafen. Al utilizar los archivos guardados con Beetle PSX, los archivos de libretro (.srm) y Mednafen (.mcr) son idénticos internamente, así que pueden intercambiarse entre sí modificando sus nombres. Es necesario reiniciar."
+msgstr "Selecciona el formato de datos guardados que se utilizará en la Memory Card izquierda. 'Mednafen' puede mejorar la compatibilidad con la versión independiente de Mednafen. Al utilizar los archivos guardados con Beetle PSX, los archivos de libretro (.srm) y Mednafen (.mcr) son idénticos internamente, así que pueden intercambiarse entre sí modificando sus nombres. Es necesario reiniciar."
 
 msgctxt "#30585"
 msgid "Libretro"
@@ -2311,11 +2311,11 @@ msgstr "Emula una segunda Memory Card en la ranura derecha. Nota: algunos juegos
 
 msgctxt "#30588"
 msgid "Use shared memory cards instead of separate cards for each content. Note: if 'Memory Card Method' is set to 'Libretro', only memory card slot 2 will be affected. Restart required."
-msgstr "Utiliza Memory Cards compartidas en vez de individuales para cada contenido. Nota: si la opción «Método de guardado de Memory Cards» está configurada en «Libretro», esta opción solo hará efecto a la Memory Card de la ranura 2. Es necesario reiniciar."
+msgstr "Utiliza Memory Cards compartidas en vez de individuales para cada contenido. Nota: si la opción 'Método de Guardado de Memory Cards' está configurada en 'Libretro', esta opción solo hará efecto a la Memory Card de la ranura 2. Es necesario reiniciar."
 
 msgctxt "#30589"
 msgid "Memory card currently loaded in the left slot. This option will only work if Memory Card Method is set to Mednafen."
-msgstr "La Memory Card que está cargada en la ranura izquierda. Esta opción solo funcionará si la opción «Método de guardado de Memory Cards» está configurada como «Mednafen»."
+msgstr "La Memory Card que está cargada en la ranura izquierda. Esta opción solo funcionará si la opción Método de Guardado de Memory Cards está configurada como Mednafen."
 
 msgctxt "#30590"
 msgid "41"
@@ -2411,15 +2411,15 @@ msgstr "63"
 
 msgctxt "#30613"
 msgid "Memory card currently loaded in the right slot. This option will only work if Memory Card Slot 2 is enabled."
-msgstr "La Memory Card que está cargada en la ranura derecha. Solo funcionará si la ranura para Memory Card 2 está activada."
+msgstr "La Memory Card que está cargada en la ranura derecha. Solo funcionará si la Ranura para Memory Card 2 está activada."
 
 msgctxt "#30614"
 msgid "1 (Default)"
-msgstr "1 (por defecto)"
+msgstr "1 (Por defecto)"
 
 msgctxt "#30615"
 msgid "Emulation Hacks"
-msgstr "Arreglos de emulación"
+msgstr "Arreglos de Emulación"
 
 msgctxt "#30616"
 msgid "Change emulation accuracy settings affecting low-level performance and compatibility."
@@ -2427,7 +2427,7 @@ msgstr "Cambia las opciones de precisión de la emulación, las cuales afectan a
 
 msgctxt "#30617"
 msgid "Some games (e.g. Doom, Hexen, Soul Blade, etc.) draw horizontal lines by stretching single-pixel-high triangles across the screen, which are rasterized as a row of pixels on original hardware. This hack detects these small triangles and converts them to quads as required, allowing them to be displayed properly on the hardware renderers and at upscaled internal resolutions. 'Aggressive' is required for some titles (e.g. Dark Forces, Duke Nukem) but may otherwise introduce graphical glitches. Leave at 'Default' if unsure."
-msgstr "Ciertos juegos (Doom, Hexen, Soul Blade, etcétera) dibujan líneas horizontales estirando triángulos de un píxel de altura a lo largo de la pantalla, que luego son rasterizados como una hilera de píxeles en el hardware original. Este hack detecta esos triángulos y los convierte en rectángulos según sea necesario, permitiendo que se muestren correctamente en los renderizadores por hardware y en resoluciones internas superiores a la nativa. La opción «Agresivo» es necesaria en ciertos títulos (p. ej.: Dark Forces, Duke Nukem) pero puede producir defectos visuales en otros. En caso de duda, seleccionar «Por defecto»."
+msgstr "Ciertos juegos (Doom, Hexen, Soul Blade, etcétera) dibujan líneas horizontales estirando triángulos de un píxel de altura a lo largo de la pantalla, que luego son rasterizados como una hilera de píxeles en el hardware original. Este hack detecta esos triángulos y los convierte en rectángulos según sea necesario, permitiendo que se muestren correctamente en los renderizadores por hardware y en resoluciones internas superiores a la nativa. La opción 'Agresivo' es necesaria en ciertos títulos (p. ej.: Dark Forces, Duke Nukem) pero puede producir defectos visuales en otros. En caso de duda, seleccionar 'Por defecto'."
 
 msgctxt "#30618"
 msgid "Default"
@@ -2443,15 +2443,15 @@ msgstr "Renderiza los contenidos 3D en formato anamórfico y hace que el framebu
 
 msgctxt "#30621"
 msgid "Aspect ratio to be used by the Widescreen Mode Hack."
-msgstr "Indica la relación de aspecto usada por el hack del modo panorámico."
+msgstr "Indica la relación de aspecto usada por el Hack del Modo Panorámico."
 
 msgctxt "#30622"
 msgid "SPU Silent Voice Optimization"
-msgstr "Optimización de voces silenciosas de la SPU"
+msgstr "Optimización de Voces Silenciosas de la SPU"
 
 msgctxt "#30623"
 msgid "Skip the per-sample processing of voices whose envelope has fully released. Audio output is identical; the optimization automatically disables itself while the SPU IRQ is in use. Saves roughly 5-10% of frame time. Disable for fully accurate SPU register state."
-msgstr "Omite el procesamiento por muestra de las voces cuya envolvente se ha liberado por completo. La salida de audio es idéntica; la optimización se desactiva automáticamente mientras se usa la IRQ de la SPU. Ahorra aproximadamente entre un 5 y un 10 % del tiempo de fotograma. Desactivarla permite obtener un estado de los registros de la SPU totalmente preciso."
+msgstr "Omite el procesamiento por muestra de las voces cuya envolvente se ha liberado por completo. La salida de audio es idéntica; la optimización se desactiva automáticamente mientras se usa la IRQ de la SPU. Ahorra aproximadamente entre un 5 y un 10% del tiempo de fotograma. Desactivarla permite obtener un estado de los registros de la SPU totalmente preciso."
 
 msgctxt "#30624"
 msgid "Dynamically recompile CPU instructions to native instructions. Much faster than interpreter, but CPU timing is less accurate, and may have bugs."
@@ -2459,15 +2459,15 @@ msgstr "Recompila de forma dinámica las instrucciones de la CPU a instrucciones
 
 msgctxt "#30625"
 msgid "Disabled (Beetle Interpreter)"
-msgstr "Desactivada (intérprete Beetle)"
+msgstr "Desactivada (Intérprete Beetle)"
 
 msgctxt "#30626"
 msgid "Max Performance"
-msgstr "Máximo rendimiento"
+msgstr "Máximo Rendimiento"
 
 msgctxt "#30627"
 msgid "Lightrec Interpreter"
-msgstr "Intérprete lightrec"
+msgstr "Intérprete Lightrec"
 
 msgctxt "#30628"
 msgid "Some games require 'Full' invalidation, some require 'DMA Only'."
@@ -2479,23 +2479,23 @@ msgstr "Completa"
 
 msgctxt "#30630"
 msgid "DMA Only (Slightly Faster)"
-msgstr "Solo DMA (algo más rápida)"
+msgstr "Solo DMA (Algo Más Rápida)"
 
 msgctxt "#30631"
 msgid "Dynarec Cycles Per Instruction"
-msgstr "Ciclos por instrucción del dynarec"
+msgstr "Ciclos por Instrucción del Dynarec"
 
 msgctxt "#30632"
 msgid "Cycles the dynarec charges per CPU instruction. '2' is faster, but the emulated CPU appears half-speed to games that pace themselves against it - set '1' for games whose CD streaming stalls or hangs under the dynarec (e.g. Parasite Eve 2). The '1' setting charges memory accesses two cycles and everything else one, close to the real CPU."
-msgstr "Ciclos que el dynarec contabiliza por cada instrucción de la CPU. «2» es más rápido, pero la CPU emulada parece ir a la mitad de velocidad en los juegos que se sincronizan con ella; se recomienda «1» en los juegos cuya lectura continua del CD se atasca o se cuelga con el dynarec (p. ej.: Parasite Eve 2). El ajuste «1» contabiliza dos ciclos por cada acceso a memoria y uno por todo lo demás, algo cercano a la CPU real."
+msgstr "Ciclos que el dynarec contabiliza por cada instrucción de la CPU. '2' es más rápido, pero la CPU emulada parece ir a la mitad de velocidad en los juegos que se sincronizan con ella; se recomienda '1' en los juegos cuya lectura continua del CD se atasca o se cuelga con el dynarec (p. ej.: Parasite Eve 2). El ajuste '1' contabiliza dos ciclos por cada acceso a memoria y uno por todo lo demás, algo cercano a la CPU real."
 
 msgctxt "#30633"
 msgid "2 (Default)"
-msgstr "2 (por defecto)"
+msgstr "2 (Por defecto)"
 
 msgctxt "#30634"
 msgid "1 (Accurate, Fixes Parasite Eve 2 etc.)"
-msgstr "1 (preciso, corrige Parasite Eve 2, etc.)"
+msgstr "1 (Preciso, corrige Parasite Eve 2, etc.)"
 
 msgctxt "#30635"
 msgid "Max cycles run by CPU before a GPU/DMA/MDEC/Timer Update is checked, higher number will be faster, has much less impact on beetle interpreter than dynarec."
@@ -2503,7 +2503,7 @@ msgstr "Indica el número máximo de ciclos que debe ejecutar la CPU antes de co
 
 msgctxt "#30636"
 msgid "128 (Default)"
-msgstr "128 (por defecto)"
+msgstr "128 (Por defecto)"
 
 msgctxt "#30637"
 msgid "384"
@@ -2567,7 +2567,7 @@ msgstr "Indica el número máximo de muestras que debe ejecutar la SPU antes de 
 
 msgctxt "#30652"
 msgid "Dynarec SP GP Hit RAM Optimization"
-msgstr "Optimización de acceso a RAM de SP/GP del dynarec"
+msgstr "Optimización de Acceso a RAM de SP/GP del Dynarec"
 
 msgctxt "#30653"
 msgid "Enabled will generate faster code, but potentially crash, by assuming sp and gp registers always point to ram, disabled is more widely compatible"
@@ -2575,7 +2575,7 @@ msgstr "Al activarla se genera código más rápido, pero puede provocar cuelgue
 
 msgctxt "#30654"
 msgid "Compatibility Settings"
-msgstr "Ajustes de compatibilidad"
+msgstr "Ajustes de Compatibilidad"
 
 msgctxt "#30655"
 msgid "Apply compatibility settings per game and per setting. Disable to allow user-selected settings to override them."
@@ -2583,11 +2583,11 @@ msgstr "Aplica ajustes de compatibilidad por juego y por ajuste. Al desactivarla
 
 msgctxt "#30656"
 msgid "Enabled (Recommended)"
-msgstr "Activado (recomendado)"
+msgstr "Activado (Recomendado)"
 
 msgctxt "#30657"
 msgid "Disabled (Allow Overrides)"
-msgstr "Desactivado (permitir anulaciones)"
+msgstr "Desactivado (Permitir Anulaciones)"
 
 #~ msgctxt "#30005"
 #~ msgid "Wireframe Mode (Debug)"
