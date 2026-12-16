@@ -7,19 +7,19 @@ msgstr ""
 "Project-Id-Version: game.libretro.beetle-psx\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2019-08-24 22:21i\n"
-"PO-Revision-Date: 2024-12-27 21:46+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-16 21:31+0000\n"
+"Last-Translator: enterthedragon <julian@hotmail.de>\n"
 "Language-Team: German <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-beetle-psx-hw/de_de/>\n"
 "Language: de_de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.9.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Sony - PlayStation (Beetle PSX HW)"
-msgstr ""
+msgstr "Sony – PlayStation (Beetle PSX HW)"
 
 msgctxt "Addon Description"
 msgid "Beetle PSX is the PlayStation module of Beetle, a port of Madnafen."
@@ -31,15 +31,15 @@ msgstr "Interne GPU-Auflösung"
 
 msgctxt "#30002"
 msgid "Internal Color Depth"
-msgstr ""
+msgstr "Interne Farbtiefe"
 
 msgctxt "#30003"
 msgid "Dithering Pattern"
-msgstr ""
+msgstr "Ditheringmuster"
 
 msgctxt "#30004"
 msgid "Texture Filtering"
-msgstr ""
+msgstr "Texturfilterung"
 
 msgctxt "#30007"
 msgid "Display Internal FPS"
@@ -51,15 +51,15 @@ msgstr "Vollständigen VRAM anzeigen (Debugging)"
 
 msgctxt "#30009"
 msgid "Analog Self-Calibration"
-msgstr ""
+msgstr "Analoge Selbstkalibrierung"
 
 msgctxt "#30011"
 msgid "DualShock Analog Mode Combo"
-msgstr ""
+msgstr "DualShock-Analogmodus-Tastenkombination"
 
 msgctxt "#30012"
 msgid "DualShock Analog Mode Combo Hold Delay"
-msgstr ""
+msgstr "Halteverzögerung für DualShock-Analogmodus-Kombination"
 
 msgctxt "#30015"
 msgid "Gun Input Mode"
@@ -79,7 +79,7 @@ msgstr "neGcon-Verdrehungs-Rückmeldung"
 
 msgctxt "#30021"
 msgid "neGcon Twist Deadzone"
-msgstr ""
+msgstr "neGcon-Verdrehungs-Totzone"
 
 msgctxt "#30027"
 msgid "PGXP Operation Mode"
@@ -87,15 +87,15 @@ msgstr "PGXP-Betriebsart"
 
 msgctxt "#30028"
 msgid "PGXP 2D Geometry Tolerance"
-msgstr ""
+msgstr "PGXP-2D-Geometrietoleranz"
 
 msgctxt "#30029"
 msgid "PGXP Primitive Culling"
-msgstr ""
+msgstr "PGXP-Primitive-Culling"
 
 msgctxt "#30030"
 msgid "PGXP Vertex Cache"
-msgstr ""
+msgstr "PGXP-Vertex-Cache"
 
 msgctxt "#30031"
 msgid "PGXP Perspective Correct Texturing"
@@ -115,19 +115,19 @@ msgstr "Seitenverhältnis für Breitbildmodus-Hack"
 
 msgctxt "#30035"
 msgid "CPU Frequency Scaling (Overclock)"
-msgstr ""
+msgstr "CPU-Frequenzskalierung (Übertaktung)"
 
 msgctxt "#30036"
 msgid "GTE Overclock"
-msgstr ""
+msgstr "GTE-Übertaktung"
 
 msgctxt "#30037"
 msgid "Skip BIOS"
-msgstr ""
+msgstr "BIOS überspringen"
 
 msgctxt "#30040"
 msgid "Software Framebuffer"
-msgstr ""
+msgstr "Software-Framebuffer"
 
 msgctxt "#30041"
 msgid "CPU Dynarec"
@@ -151,7 +151,7 @@ msgstr "Von Core gemeldetes FPS-Timing"
 
 msgctxt "#30047"
 msgid "Crop Overscan"
-msgstr ""
+msgstr "Overscan zuschneiden"
 
 msgctxt "#30048"
 msgid "Additional Cropping"
@@ -215,7 +215,7 @@ msgstr "BIOS überschreiben"
 
 msgctxt "#30064"
 msgid "Renderer"
-msgstr ""
+msgstr "Renderer"
 
 msgctxt "#30065"
 msgid "Multitap on Port 1"
@@ -267,7 +267,7 @@ msgstr "Systemregion"
 
 msgctxt "#30077"
 msgid "System"
-msgstr ""
+msgstr "System"
 
 msgctxt "#30078"
 msgid "Change system and overclocking options."
@@ -283,283 +283,283 @@ msgstr "100 % (Nativ)"
 
 msgctxt "#30081"
 msgid "50%"
-msgstr ""
+msgstr "50 %"
 
 msgctxt "#30082"
 msgid "60%"
-msgstr ""
+msgstr "60 %"
 
 msgctxt "#30083"
 msgid "70%"
-msgstr ""
+msgstr "70 %"
 
 msgctxt "#30084"
 msgid "80%"
-msgstr ""
+msgstr "80 %"
 
 msgctxt "#30085"
 msgid "90%"
-msgstr ""
+msgstr "90 %"
 
 msgctxt "#30086"
 msgid "110%"
-msgstr ""
+msgstr "110 %"
 
 msgctxt "#30087"
 msgid "120%"
-msgstr ""
+msgstr "120 %"
 
 msgctxt "#30088"
 msgid "130%"
-msgstr ""
+msgstr "130 %"
 
 msgctxt "#30089"
 msgid "140%"
-msgstr ""
+msgstr "140 %"
 
 msgctxt "#30090"
 msgid "150%"
-msgstr ""
+msgstr "150 %"
 
 msgctxt "#30091"
 msgid "160%"
-msgstr ""
+msgstr "160 %"
 
 msgctxt "#30092"
 msgid "170%"
-msgstr ""
+msgstr "170 %"
 
 msgctxt "#30093"
 msgid "180%"
-msgstr ""
+msgstr "180 %"
 
 msgctxt "#30094"
 msgid "190%"
-msgstr ""
+msgstr "190 %"
 
 msgctxt "#30095"
 msgid "200%"
-msgstr ""
+msgstr "200 %"
 
 msgctxt "#30096"
 msgid "210%"
-msgstr ""
+msgstr "210 %"
 
 msgctxt "#30097"
 msgid "220%"
-msgstr ""
+msgstr "220 %"
 
 msgctxt "#30098"
 msgid "230%"
-msgstr ""
+msgstr "230 %"
 
 msgctxt "#30099"
 msgid "240%"
-msgstr ""
+msgstr "240 %"
 
 msgctxt "#30100"
 msgid "250%"
-msgstr ""
+msgstr "250 %"
 
 msgctxt "#30101"
 msgid "260%"
-msgstr ""
+msgstr "260 %"
 
 msgctxt "#30102"
 msgid "270%"
-msgstr ""
+msgstr "270 %"
 
 msgctxt "#30103"
 msgid "280%"
-msgstr ""
+msgstr "280 %"
 
 msgctxt "#30104"
 msgid "290%"
-msgstr ""
+msgstr "290 %"
 
 msgctxt "#30105"
 msgid "300%"
-msgstr ""
+msgstr "300 %"
 
 msgctxt "#30106"
 msgid "310%"
-msgstr ""
+msgstr "310 %"
 
 msgctxt "#30107"
 msgid "320%"
-msgstr ""
+msgstr "320 %"
 
 msgctxt "#30108"
 msgid "330%"
-msgstr ""
+msgstr "330 %"
 
 msgctxt "#30109"
 msgid "340%"
-msgstr ""
+msgstr "340 %"
 
 msgctxt "#30110"
 msgid "350%"
-msgstr ""
+msgstr "350 %"
 
 msgctxt "#30111"
 msgid "360%"
-msgstr ""
+msgstr "360 %"
 
 msgctxt "#30112"
 msgid "370%"
-msgstr ""
+msgstr "370 %"
 
 msgctxt "#30113"
 msgid "380%"
-msgstr ""
+msgstr "380 %"
 
 msgctxt "#30114"
 msgid "390%"
-msgstr ""
+msgstr "390 %"
 
 msgctxt "#30115"
 msgid "400%"
-msgstr ""
+msgstr "400 %"
 
 msgctxt "#30116"
 msgid "410%"
-msgstr ""
+msgstr "410 %"
 
 msgctxt "#30117"
 msgid "420%"
-msgstr ""
+msgstr "420 %"
 
 msgctxt "#30118"
 msgid "430%"
-msgstr ""
+msgstr "430 %"
 
 msgctxt "#30119"
 msgid "440%"
-msgstr ""
+msgstr "440 %"
 
 msgctxt "#30120"
 msgid "450%"
-msgstr ""
+msgstr "450 %"
 
 msgctxt "#30121"
 msgid "460%"
-msgstr ""
+msgstr "460 %"
 
 msgctxt "#30122"
 msgid "470%"
-msgstr ""
+msgstr "470 %"
 
 msgctxt "#30123"
 msgid "480%"
-msgstr ""
+msgstr "480 %"
 
 msgctxt "#30124"
 msgid "490%"
-msgstr ""
+msgstr "490 %"
 
 msgctxt "#30125"
 msgid "500%"
-msgstr ""
+msgstr "500 %"
 
 msgctxt "#30126"
 msgid "510%"
-msgstr ""
+msgstr "510 %"
 
 msgctxt "#30127"
 msgid "520%"
-msgstr ""
+msgstr "520 %"
 
 msgctxt "#30128"
 msgid "530%"
-msgstr ""
+msgstr "530 %"
 
 msgctxt "#30129"
 msgid "540%"
-msgstr ""
+msgstr "540 %"
 
 msgctxt "#30130"
 msgid "550%"
-msgstr ""
+msgstr "550 %"
 
 msgctxt "#30131"
 msgid "560%"
-msgstr ""
+msgstr "560 %"
 
 msgctxt "#30132"
 msgid "570%"
-msgstr ""
+msgstr "570 %"
 
 msgctxt "#30133"
 msgid "580%"
-msgstr ""
+msgstr "580 %"
 
 msgctxt "#30134"
 msgid "590%"
-msgstr ""
+msgstr "590 %"
 
 msgctxt "#30135"
 msgid "600%"
-msgstr ""
+msgstr "600 %"
 
 msgctxt "#30136"
 msgid "610%"
-msgstr ""
+msgstr "610 %"
 
 msgctxt "#30137"
 msgid "620%"
-msgstr ""
+msgstr "620 %"
 
 msgctxt "#30138"
 msgid "630%"
-msgstr ""
+msgstr "630 %"
 
 msgctxt "#30139"
 msgid "640%"
-msgstr ""
+msgstr "640 %"
 
 msgctxt "#30140"
 msgid "650%"
-msgstr ""
+msgstr "650 %"
 
 msgctxt "#30141"
 msgid "660%"
-msgstr ""
+msgstr "660 %"
 
 msgctxt "#30142"
 msgid "670%"
-msgstr ""
+msgstr "670 %"
 
 msgctxt "#30143"
 msgid "680%"
-msgstr ""
+msgstr "680 %"
 
 msgctxt "#30144"
 msgid "690%"
-msgstr ""
+msgstr "690 %"
 
 msgctxt "#30145"
 msgid "700%"
-msgstr ""
+msgstr "700 %"
 
 msgctxt "#30146"
 msgid "710%"
-msgstr ""
+msgstr "710 %"
 
 msgctxt "#30147"
 msgid "720%"
-msgstr ""
+msgstr "720 %"
 
 msgctxt "#30148"
 msgid "730%"
-msgstr ""
+msgstr "730 %"
 
 msgctxt "#30149"
 msgid "740%"
-msgstr ""
+msgstr "740 %"
 
 msgctxt "#30150"
 msgid "750%"
-msgstr ""
+msgstr "750 %"
 
 msgctxt "#30151"
 msgid "Enable overclocking of the 2D rasterizer contained within the emulated PSX's GPU. Does not improve 3D rendering, and in general has little effect."
@@ -571,23 +571,23 @@ msgstr "1x (Nativ)"
 
 msgctxt "#30153"
 msgid "2x"
-msgstr ""
+msgstr "2x"
 
 msgctxt "#30154"
 msgid "4x"
-msgstr ""
+msgstr "4x"
 
 msgctxt "#30155"
 msgid "8x"
-msgstr ""
+msgstr "8x"
 
 msgctxt "#30156"
 msgid "16x"
-msgstr ""
+msgstr "16x"
 
 msgctxt "#30157"
 msgid "32x"
-msgstr ""
+msgstr "32x"
 
 msgctxt "#30158"
 msgid "Lower all emulated GTE (CPU coprocessor for 3D graphics) operations to a constant one-cycle latency. For games that make heavy use of the GTE, this can greatly improve frame rate and frame time stability."
@@ -619,19 +619,19 @@ msgstr "2x (Nativ)"
 
 msgctxt "#30165"
 msgid "6x"
-msgstr ""
+msgstr "6x"
 
 msgctxt "#30166"
 msgid "10x"
-msgstr ""
+msgstr "10x"
 
 msgctxt "#30167"
 msgid "12x"
-msgstr ""
+msgstr "12x"
 
 msgctxt "#30168"
 msgid "14x"
-msgstr ""
+msgstr "14x"
 
 msgctxt "#30169"
 msgid "Skip the PlayStation BIOS boot animation normally displayed when loading content. Note: Enabling this causes compatibility issues with a number of games (PAL copy protected games, Saga Frontier, etc.)."
@@ -643,15 +643,15 @@ msgstr "Das Standard-regionsspezifische BIOS mit einem regionenfreien BIOS über
 
 msgctxt "#30171"
 msgid "PSP PS1 BIOS"
-msgstr ""
+msgstr "PSP-PS1-BIOS"
 
 msgctxt "#30172"
 msgid "PS3 PS1 BIOS"
-msgstr ""
+msgstr "PS3-PS1-BIOS"
 
 msgctxt "#30173"
 msgid "OpenBIOS"
-msgstr ""
+msgstr "OpenBIOS"
 
 msgctxt "#30174"
 msgid "Sets the fallback region used when content cannot be auto-detected (e.g. raw PS-X EXE files). Disc-based games still use the region embedded on the disc. Restart required."
@@ -663,7 +663,7 @@ msgstr "Automatisch"
 
 msgctxt "#30176"
 msgid "NTSC-J (Japan)"
-msgstr ""
+msgstr "NTSC-J (Japan)"
 
 msgctxt "#30177"
 msgid "NTSC-U (North America)"
@@ -675,7 +675,7 @@ msgstr "PAL (Europa)"
 
 msgctxt "#30179"
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 msgctxt "#30180"
 msgid "Change aspect ratio, display cropping, video filter and frame skipping settings."
@@ -695,11 +695,11 @@ msgstr "Hardware (Automatisch)"
 
 msgctxt "#30184"
 msgid "Hardware (OpenGL)"
-msgstr ""
+msgstr "Hardware (OpenGL)"
 
 msgctxt "#30185"
 msgid "Software"
-msgstr ""
+msgstr "Software"
 
 msgctxt "#30186"
 msgid "Enable accurate emulation of framebuffer effects (e.g. motion blur, FF7 battle swirl) when using hardware renderers by running a copy of the software renderer at native resolution in the background. If disabled, these operations are omitted (OpenGL) or rendered on the GPU (Vulkan). Disabling can improve performance but may cause severe graphical errors. Leave enabled if unsure."
@@ -707,183 +707,183 @@ msgstr "Aktiviere genaue Emulation von Bildspeicher-Effekten (z. Motion Blur, FF
 
 msgctxt "#30187"
 msgid "Color Format"
-msgstr ""
+msgstr "Farbformat"
 
 msgctxt "#30188"
 msgid "Selects the output color depth. '24-bit (Standard)' is the historical 8-bit-per-channel output. '30-bit Color (HDR)' outputs 10-bit-per-channel, PQ-encoded Rec.2020 (HDR10) for display on an HDR-capable screen: the renderer already carries more than 8 bits of internal precision, so this both reduces banding on upscaled gradients and lets emissive content sit above SDR white. Takes effect with the Vulkan and OpenGL hardware renderers and requires frontend HDR support; it falls back to 24-bit on the Software renderer or when the frontend cannot present HDR10. Restart required."
-msgstr ""
+msgstr "Wählt die Ausgabefarbtiefe. „24-Bit (Standard)“ ist die historische Ausgabe mit 8 Bit pro Kanal. „30-Bit-Farbe (HDR)“ gibt PQ-kodiertes Rec.2020 (HDR10) mit 10 Bit pro Kanal für die Anzeige auf einem HDR-fähigen Bildschirm aus: Da der Renderer bereits intern mit mehr als 8 Bit Genauigkeit arbeitet, reduziert dies sowohl Banding bei hochskalierten Farbverläufen als auch lässt selbstleuchtende Inhalte über SDR-Weiß liegen. Wirksam bei den Hardware-Renderern Vulkan und OpenGL und erfordert HDR-Unterstützung durch das Frontend; beim Software-Renderer oder wenn das Frontend kein HDR10 ausgeben kann, erfolgt ein Fallback auf 24 Bit. Neustart erforderlich."
 
 msgctxt "#30189"
 msgid "24-bit (Standard)"
-msgstr ""
+msgstr "24-Bit (Standard)"
 
 msgctxt "#30190"
 msgid "30-bit Color (HDR)"
-msgstr ""
+msgstr "30-Bit-Farbe (HDR)"
 
 msgctxt "#30191"
 msgid "HDR Highlight Roll-Off"
-msgstr ""
+msgstr "HDR-Spitzenlicht-Roll-Off"
 
 msgctxt "#30192"
 msgid "Selects how additive highlights that rise above SDR white are compressed toward the HDR peak, when 'Color Format' is set to '30-bit Color (HDR)'. 'Reinhard (Soft Knee)' is a gentle, gradual roll-off. 'ACES (Filmic)' uses a shoulder that rises faster and reaches the peak sooner, giving punchier highlights. Only affects over-white emissive/additive content on the hardware-renderer HDR path; ordinary colour and everything in the standard range are identical either way. Has no effect on the Software renderer or in 24-bit mode."
-msgstr ""
+msgstr "Legt fest, wie additive Spitzlichter, die über SDR-Weiß hinausgehen, in Richtung des HDR-Spitzenwerts komprimiert werden, wenn „Farbformat“ auf „30-Bit-Farbe (HDR)“ eingestellt ist. „Reinhard (Soft Knee)“ bietet ein sanftes, allmähliches Auslaufen. „ACES (Filmic)“ nutzt eine Schulter, die schneller ansteigt und den Spitzenwert früher erreicht, was für kräftigere Spitzlichter sorgt. Betrifft nur selbstleuchtende/additive Inhalte über Weiß im HDR-Pfad der Hardware-Renderer; normale Farben und alles im Standardbereich bleiben in beiden Fällen gleich. Hat keine Auswirkung auf den Software-Renderer oder im 24-Bit-Modus."
 
 msgctxt "#30193"
 msgid "Reinhard (Soft Knee)"
-msgstr ""
+msgstr "Reinhard (Soft Knee)"
 
 msgctxt "#30194"
 msgid "ACES (Filmic)"
-msgstr ""
+msgstr "ACES (Filmic)"
 
 msgctxt "#30195"
 msgid "Source Colour Primaries"
-msgstr ""
+msgstr "Quell-Farbprimärvalenzen"
 
 msgctxt "#30196"
 msgid "Selects the chromaticities the game's colours are interpreted against. PSX content was not authored on a modern Rec.709 display, and which real colours a given RGB value stands for depends on the monitor it was made on. This is independent of 'Analog Video Cable' - primaries belong to the authoring display, not the wire - so it applies to RGB output as well. 'Rec.709' (default) leaves the picture matching the 24-bit path. 'SMPTE-C' is the NTSC-era studio standard and shifts colour by around 6%. 'EBU' is the PAL equivalent and differs from Rec.709 in green alone, by about 4%. 'NTSC 1953' is the original FCC standard, dramatically wider - its green sits 40% outside Rec.709 and is only representable at all on a wide-gamut HDR display. 'Auto' picks SMPTE-C or EBU from the disc region. Works in 24-bit mode too, though every option maps some colours outside Rec.709 and a standard display clips those - 'NTSC 1953' in particular only shows properly on a wide-gamut HDR screen."
-msgstr ""
+msgstr "Legt die Farborte fest, anhand derer die Spielfarben interpretiert werden. PSX-Inhalte wurden nicht auf einem modernen Rec.709-Display erstellt, und welche realen Farben ein bestimmter RGB-Wert darstellt, hängt vom Monitor ab, auf dem er erstellt wurde. Dies ist unabhängig vom „Analogen Videokabel“ – die Primärvalenzen gehören zum Erstellungsdisplay, nicht zum Kabel – und gilt daher auch für die RGB-Ausgabe. „Rec.709“ (Standard) belässt das Bild passend zum 24-Bit-Pfad. „SMPTE-C“ ist der Studio-Standard der NTSC-Ära und verschiebt Farben um etwa 6 %. „EBU“ ist das PAL-Äquivalent und weicht von Rec.709 nur bei Grün um etwa 4 % ab. „NTSC 1953“ ist der ursprüngliche FCC-Standard und deutlich breiter – sein Grün liegt 40 % außerhalb von Rec.709 und lässt sich überhaupt nur auf einem Wide-Gamut-HDR-Display darstellen. „Automatisch“ wählt SMPTE-C oder EBU anhand der Disc-Region. Funktioniert auch im 24-Bit-Modus, wobei jede Option einige Farben außerhalb von Rec.709 abbildet, die ein Standard-Display abschneidet – insbesondere „NTSC 1953“ wird nur auf einem Wide-Gamut-HDR-Bildschirm richtig dargestellt."
 
 msgctxt "#30197"
 msgid "Rec.709 (Match 24-bit)"
-msgstr ""
+msgstr "Rec.709 (Passend zu 24-Bit)"
 
 msgctxt "#30198"
 msgid "Auto (By Region)"
-msgstr ""
+msgstr "Automatisch (nach Region)"
 
 msgctxt "#30199"
 msgid "SMPTE-C (NTSC Studio)"
-msgstr ""
+msgstr "SMPTE-C (NTSC-Studio)"
 
 msgctxt "#30200"
 msgid "EBU (PAL)"
-msgstr ""
+msgstr "EBU (PAL)"
 
 msgctxt "#30201"
 msgid "NTSC 1953 (Wide)"
-msgstr ""
+msgstr "NTSC 1953 (Breit)"
 
 msgctxt "#30202"
 msgid "NTSC Black Setup"
-msgstr ""
+msgstr "NTSC-Schwarzpegel"
 
 msgctxt "#30203"
 msgid "Simulates a mismatch in where black sits in the signal. NTSC-M, as used in North America, places black 7.5 IRE above blanking; NTSC-J in Japan and PAL everywhere else place it at 0. A console and television from the same market cancel out and look correct, so this does nothing by default - it only matters when a disc crossed between them, which is the better documented difference between NTSC-J and NTSC-M hardware. 'Lifted' reads a North American signal without the compensation, raising black to about 7.5% so the picture looks washed out. 'Crushed' reads a Japanese signal as though it carried the pedestal, clipping everything below 7.5% to black and raising contrast. Only affects 'Analog Video Cable' modes other than RGB, which carries no pedestal, and has no effect on PAL discs."
-msgstr ""
+msgstr "Simuliert eine Abweichung bei der Position von Schwarz im Signal. NTSC-M, wie es in Nordamerika verwendet wird, legt Schwarz 7,5 IRE über das Austastsignal; NTSC-J in Japan und PAL überall sonst legen es auf 0. Konsole und Fernseher aus demselben Markt heben sich gegenseitig auf und wirken korrekt, sodass dies standardmäßig nichts bewirkt – es spielt nur dann eine Rolle, wenn eine Disc zwischen beiden Märkten gewechselt hat, was den bekannteren Unterschied zwischen NTSC-J- und NTSC-M-Hardware darstellt. „Angehoben“ liest ein nordamerikanisches Signal ohne Ausgleich und hebt Schwarz auf etwa 7,5 % an, wodurch das Bild ausgewaschen wirkt. „Abgeschnitten“ liest ein japanisches Signal so, als enthielte es den Sockel (Pedestal), schneidet alles unter 7,5 % auf Schwarz ab und erhöht den Kontrast. Betrifft nur Modi des „Analogen Videokabels“ außer RGB, das keinen Sockel überträgt, und hat keine Auswirkung auf PAL-Discs."
 
 msgctxt "#30204"
 msgid "Matched (No Shift)"
-msgstr ""
+msgstr "Angepasst (keine Verschiebung)"
 
 msgctxt "#30205"
 msgid "Lifted (NTSC-M Signal, 0 IRE Display)"
-msgstr ""
+msgstr "Angehoben (NTSC-M-Signal, 0-IRE-Anzeige)"
 
 msgctxt "#30206"
 msgid "Crushed (NTSC-J Signal, 7.5 IRE Display)"
-msgstr ""
+msgstr "Abgeschnitten (NTSC-J-Signal, 7,5-IRE-Anzeige)"
 
 msgctxt "#30207"
 msgid "Analog Carrier Phase Error"
-msgstr ""
+msgstr "Analoger Farbträger-Phasenfehler"
 
 msgctxt "#30208"
 msgid "Misaligns the decoder's colour carrier by the given number of degrees, as a mistuned or drifting television would be. Zero on a direct cable; a real effect over RF, where the modulator and channel introduce it. The two systems fail very differently, which is the point: on NTSC the whole picture shifts hue and stays shifted, while on PAL the error lands opposite on alternate lines and the decoder's delay line averages most of it back out, trading a little saturation for it. Only affects 'Analog Video Cable' modes other than RGB."
-msgstr ""
+msgstr "Verschiebt den Farbträger des Decoders um die angegebene Gradzahl, wie es bei einem verstellten oder driftenden Fernseher der Fall wäre. Bei einem direkten Kabel null; ein realer Effekt über RF, wo Modulator und Kanal ihn einbringen. Die beiden Systeme verhalten sich dabei sehr unterschiedlich, worum es hier geht: Bei NTSC verschiebt sich der Farbton des gesamten Bildes und bleibt verschoben, während bei PAL der Fehler in abwechselnden Zeilen entgegengesetzt auftritt und die Verzögerungsleitung des Decoders den Großteil davon wieder mittelt – auf Kosten einer leichten Sättigungseinbuße. Betrifft nur Modi des „Analogen Videokabels“ außer RGB."
 
 msgctxt "#30209"
 msgid "Off"
-msgstr ""
+msgstr "Aus"
 
 msgctxt "#30210"
 msgid "5 degrees"
-msgstr ""
+msgstr "5 Grad"
 
 msgctxt "#30211"
 msgid "10 degrees"
-msgstr ""
+msgstr "10 Grad"
 
 msgctxt "#30212"
 msgid "25 degrees"
-msgstr ""
+msgstr "25 Grad"
 
 msgctxt "#30213"
 msgid "45 degrees"
-msgstr ""
+msgstr "45 Grad"
 
 msgctxt "#30214"
 msgid "Analog Video Cable"
-msgstr ""
+msgstr "Analoges Videokabel"
 
 msgctxt "#30215"
 msgid "Simulates the cable between the console and the television, including the colour encoding and the television's decoder. 'No Simulation' switches the chain off entirely and hands the framebuffer straight to the display (default). 'RGB (SCART)' is the sharpest output the PSX could produce: the multi-out carries analog RGB, so nothing is modulated and none of the encoding artifacts below can occur - but it is still an analog wire, so it is band-limited by the console's video amplifier and the set's input stage rather than being infinitely sharp. 'S-Video' band-limits colour heavily but keeps luma and colour on separate wires, so fine detail stays clean. 'Composite' sums them onto one wire, which the decoder then has to pull apart again, costing luma detail and adding colour smearing and rainbow fringing on fine patterns. 'RF' models an external modulator - the console itself has none, only a DC jack to power one - narrowing luma further and adding the beat pattern the sound carrier makes against the colour subcarrier, which is strongest on saturated colour. Works at any internal resolution: the extra samples are resolved down before the signal is generated, so higher settings act as supersampling into the cable rather than a wider signal, and the output still carries the sub-pixel detail the decoder produces. Supported by the Vulkan and OpenGL renderers, and ignored by the Software renderer. On OpenGL the filter that removes 'hanging dots' - the fine dotted pattern along horizontal colour edges - needs GL 4.3 or GLES 3.1; on an older driver the simulation still runs, but 'Composite' and 'RF' will show those dots. Applies immediately; no restart needed."
-msgstr ""
+msgstr "Simuliert das Kabel zwischen Konsole und Fernseher einschließlich Farbkodierung und Fernseh-Decoder. „Keine Simulation“ schaltet die Kette vollständig ab und übergibt den Framebuffer direkt an die Anzeige (Standard). „RGB (SCART)“ ist die schärfste Ausgabe, die die PSX erzeugen konnte: Der Multi-Out führt analoges RGB, sodass nichts moduliert wird und keines der unten genannten Kodierungsartefakte auftritt – es bleibt aber eine analoge Leitung und ist durch den Videoverstärker der Konsole sowie die Eingangsstufe des Geräts bandbegrenzt statt unendlich scharf. „S-Video“ begrenzt die Farbbandbreite stark, hält Helligkeit (Luma) und Farbe aber auf getrennten Leitungen, wodurch feine Details sauber bleiben. „Composite“ führt beide auf einer Leitung zusammen, die der Decoder wieder trennen muss, was Luminanzdetails kostet sowie Farbverschmierungen und Regenbogensäume bei feinen Mustern verursacht. „RF“ modelliert einen externen Modulator – die Konsole selbst besitzt keinen, sondern nur eine Gleichstrombuchse zur Stromversorgung –, verengt die Luminanz weiter und fügt das Schwebungsmuster hinzu, das der Tonträger mit dem Farbträger erzeugt, am stärksten bei gesättigten Farben. Funktioniert bei jeder internen Auflösung: Zusätzliche Samples werden vor der Signalerzeugung aufgelöst, sodass höhere Werte wie Supersampling in das Kabel wirken und nicht wie ein breiteres Signal, wobei die Ausgabe weiterhin die vom Decoder erzeugten Subpixel-Details behält. Wird von den Vulkan- und OpenGL-Renderern unterstützt und vom Software-Renderer ignoriert. Unter OpenGL benötigt der Filter zum Entfernen von „Hanging Dots“ – dem feinen Punktmuster entlang horizontaler Farbkanten – GL 4.3 oder GLES 3.1; auf einem älteren Treiber läuft die Simulation zwar, aber „Composite“ und „RF“ zeigen diese Punkte. Wirkt sofort; kein Neustart erforderlich."
 
 msgctxt "#30216"
 msgid "No Simulation"
-msgstr ""
+msgstr "Keine Simulation"
 
 msgctxt "#30217"
 msgid "RGB (SCART)"
-msgstr ""
+msgstr "RGB (SCART)"
 
 msgctxt "#30218"
 msgid "S-Video"
-msgstr ""
+msgstr "S-Video"
 
 msgctxt "#30219"
 msgid "Composite"
-msgstr ""
+msgstr "Composite"
 
 msgctxt "#30220"
 msgid "RF"
-msgstr ""
+msgstr "RF"
 
 msgctxt "#30221"
 msgid "Reference Display Gamma"
-msgstr ""
+msgstr "Referenz-Display-Gamma"
 
 msgctxt "#30222"
 msgid "Selects the display gamma the console's output is assumed to be viewed through. Used in two places: to linearise the picture before re-encoding it for HDR, and to decide what 'average' means when supersampled or multisampled samples are combined - those estimate how much light a pixel emits, so they are averaged as light rather than as stored values. This decides whether HDR lands at the same brightness the standard path did on your screen - it does not change accuracy, only the match between the two. 'BT.1886 (Gamma 2.4)' is the default and matches the frontend's own SDR-to-HDR conversion and a TV-like reference. 'Gamma 2.2' suits a PC monitor tracking sRGB's nominal gamma. 'sRGB (Piecewise)' matches how Windows composites standard content onto an HDR desktop and lifts shadow detail. If HDR looks dimmer or more contrasty than 24-bit on the same display, try 'Gamma 2.2' or 'sRGB (Piecewise)'. Has no effect on the Software renderer."
-msgstr ""
+msgstr "Wählt das Display-Gamma, durch das die Konsolenausgabe voraussichtlich betrachtet wird. Wird an zwei Stellen verwendet: zum Linearisieren des Bildes vor der Neukodierung für HDR sowie zur Festlegung, was „Durchschnitt“ bedeutet, wenn Samples aus Supersampling oder Multisampling kombiniert werden – diese schätzen, wie viel Licht ein Pixel abgibt, und werden daher als Licht statt als gespeicherte Werte gemittelt. Dies bestimmt, ob HDR auf Ihrem Bildschirm bei derselben Helligkeit landet wie der Standardpfad – es ändert nicht die Genauigkeit, sondern nur die Abstimmung zwischen beiden. „BT.1886 (Gamma 2.4)“ ist der Standard und entspricht der eigenen SDR-zu-HDR-Konvertierung des Frontends sowie einer fernsehähnlichen Referenz. „Gamma 2.2“ passt zu einem PC-Monitor, der dem Nenn-Gamma von sRGB folgt. „sRGB (Piecewise)“ entspricht der Art, wie Windows Standardinhalte auf einen HDR-Desktop zusammensetzt, und hebt Schattendetails an. Wenn HDR auf demselben Display dunkler oder kontrastreicher als 24-Bit wirkt, testen Sie „Gamma 2.2“ oder „sRGB (Piecewise)“. Hat keine Auswirkung auf den Software-Renderer."
 
 msgctxt "#30223"
 msgid "BT.1886 (Gamma 2.4)"
-msgstr ""
+msgstr "BT.1886 (Gamma 2.4)"
 
 msgctxt "#30224"
 msgid "Gamma 2.2"
-msgstr ""
+msgstr "Gamma 2.2"
 
 msgctxt "#30225"
 msgid "sRGB (Piecewise)"
-msgstr ""
+msgstr "sRGB (Stückweise)"
 
 msgctxt "#30226"
 msgid "HDR Additive Overbright"
-msgstr ""
+msgstr "HDR-Additive-Überhellung"
 
 msgctxt "#30227"
 msgid "Controls whether additive and subtractive blend sources may exceed reference white on the hardware-renderer HDR path, when 'Color Format' is set to '30-bit Color (HDR)'. On the OpenGL renderer this affects additive sources only. 'Off' clamps each source to reference white before blending (matching real hardware), so highlights only rise above white where translucent layers stack - accurate and controlled. 'On' lets bright modulated sources push additive/subtractive effects roughly twice as hard for punchier single-layer glow (lasers, lightning, flames), at the cost of accuracy. Opaque surfaces are clamped either way. No effect on the Software renderer or in 24-bit mode."
-msgstr ""
+msgstr "Steuert, ob additive und subtraktive Blend-Quellen im HDR-Pfad der Hardware-Renderer Referenzweiß überschreiten dürfen, wenn „Farbformat“ auf „30-Bit-Farbe (HDR)“ eingestellt ist. Beim OpenGL-Renderer betrifft dies nur additive Quellen. „Aus“ begrenzt jede Quelle vor dem Blenden auf Referenzweiß (entspricht der realen Hardware), sodass Spitzlichter nur dort über Weiß steigen, wo halbtransparente Ebenen übereinanderliegen – genau und kontrolliert. „Ein“ erlaubt es hellen modulierten Quellen, additive/subtraktive Effekte etwa doppelt so stark anzutreiben, um ein kräftigeres Leuchten auf einer einzelnen Ebene zu erzielen (Laser, Blitze, Flammen), auf Kosten der Genauigkeit. Undurchsichtige Oberflächen werden in beiden Fällen begrenzt. Keine Auswirkung auf den Software-Renderer oder im 24-Bit-Modus."
 
 msgctxt "#30228"
 msgid "Off (Reference White Sources)"
-msgstr ""
+msgstr "Aus (Referenzweiß-Quellen)"
 
 msgctxt "#30229"
 msgid "On (Boosted Sources)"
-msgstr ""
+msgstr "Ein (Verstärkte Quellen)"
 
 msgctxt "#30230"
 msgid "HDR True Multi-Pass Blending"
-msgstr ""
+msgstr "HDR – Echtes Multi-Pass-Blending"
 
 msgctxt "#30231"
 msgid "Selects how subtractive semi-transparency is blended on the Vulkan HDR path, when 'Color Format' is set to '30-bit Color (HDR)'. Both settings floor the result at zero exactly as real hardware does. 'Off' uses fixed-function blending followed by a single cheap floor pass per batch - hardware-accurate at almost no cost. 'On' instead routes every subtractive primitive through the same per-primitive programmable blend path used for mask-tested draws; this additionally lets 'HDR Additive Overbright' boost subtractive sources (deeper single-layer cuts), at a per-primitive synchronisation cost that can add up in subtractive-heavy scenes such as drop shadows and screen fades. No effect on the OpenGL/Software renderers or in 24-bit mode."
-msgstr ""
+msgstr "Legt fest, wie subtraktive Teiltransparenz im Vulkan-HDR-Pfad geblendet wird, wenn „Farbformat“ auf „30-Bit-Farbe (HDR)“ eingestellt ist. Beide Einstellungen begrenzen das Ergebnis nach unten bei null, genau wie die echte Hardware. „Aus“ verwendet Fixed-Function-Blending gefolgt von einem einzelnen, günstigen Begrenzungsdurchlauf pro Batch – hardwaregenau bei fast keinem Aufwand. „Ein“ leitet stattdessen jedes subtraktive Primitiv über denselben programmierbaren Blend-Pfad pro Primitiv wie maskengeprüfte Zeichenvorgänge; dadurch kann „HDR-Additive-Überhellung“ zusätzlich subtraktive Quellen verstärken (tiefere Schnitte auf einer Ebene), allerdings mit Synchronisationskosten pro Primitiv, die sich in Szenen mit viel Subtraktion – etwa Schlagschatten und Bildüberblendungen – summieren können. Keine Auswirkung auf die OpenGL-/Software-Renderer oder im 24-Bit-Modus."
 
 msgctxt "#30232"
 msgid "Higher color depth can reduce color banding effects without the use of dithering. 16 bpp emulates original hardware but may have visible banding if dithering is not enabled. 'Dithering Pattern' is recommended to be disabled when this option is set to 32 bpp."
@@ -895,7 +895,7 @@ msgstr "16 bpp (Nativ)"
 
 msgctxt "#30234"
 msgid "32 bpp"
-msgstr ""
+msgstr "32 bpp"
 
 msgctxt "#30235"
 msgid "'1x (Native)' emulates native low resolution dithering used by original hardware to smooth out color banding artifacts visible at native color depth. 'Internal Resolution' scales dithering granularity to the configured internal resolution for cleaner results. Recommended to be disabled when running at 32 bpp color depth. Note: On Vulkan, enabling this will force downsampling to native color depth, while disabling will automatically enable output at higher color depth."
@@ -915,7 +915,7 @@ msgstr "Nächste"
 
 msgctxt "#30239"
 msgid "Bilinear"
-msgstr ""
+msgstr "Bilinear"
 
 msgctxt "#30240"
 msgid "3-Point"
@@ -923,15 +923,15 @@ msgstr "3-Punkt"
 
 msgctxt "#30241"
 msgid "SABR"
-msgstr ""
+msgstr "SABR"
 
 msgctxt "#30242"
 msgid "xBR"
-msgstr ""
+msgstr "xBR"
 
 msgctxt "#30243"
 msgid "JINC2"
-msgstr ""
+msgstr "JINC2"
 
 msgctxt "#30244"
 msgid "Automatic Toggling allows the core to switch between progressive and interlaced rates."
