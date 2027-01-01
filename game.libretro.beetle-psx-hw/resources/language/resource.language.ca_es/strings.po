@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.beetle-psx\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2019-08-24 22:21i\n"
-"PO-Revision-Date: 2026-12-23 10:50+0000\n"
+"PO-Revision-Date: 2027-01-01 03:01+0000\n"
 "Last-Translator: Xean <xeanhort007@gmail.com>\n"
 "Language-Team: Catalan (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-beetle-psx-hw/ca_es/>\n"
 "Language: ca_es\n"
@@ -979,7 +979,7 @@ msgstr "A causa de la diferència entre estàndards, els jocs PAL solen semblar 
 
 msgctxt "#30255"
 msgid "This setting is ignored when the Widescreen Mode Hack or Display Full VRAM options are enabled."
-msgstr "Aquesta opció és ignorada si la correcció de pantalla panoràmica o mostrar VRAM completa està activada."
+msgstr "Aquesta opció és ignorada si la correcció de pantalla panoràmica o mostrar la VRAM completa està activada."
 
 msgctxt "#30256"
 msgid "Corrected"
